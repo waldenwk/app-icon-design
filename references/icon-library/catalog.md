@@ -191,3 +191,46 @@
 | ![X](global/x.png) | X | X Corp. | [链接](https://apps.apple.com/app/id333903271) | `references/icon-library/global/x.png` |
 | ![Telegram](global/telegram.png) | Telegram | Telegram FZ-LLC | [链接](https://apps.apple.com/app/id686449807) | `references/icon-library/global/telegram.png` |
 | ![TikTok](global/tiktok.png) | TikTok | TIKTOK PTE. LTD. | [链接](https://apps.apple.com/app/id835599320) | `references/icon-library/global/tiktok.png` |
+
+## 汽车
+
+| 图标 | 名称 | 厂商 | App Store | 文件 |
+| --- | --- | --- | --- | --- |
+| ![汽车之家](car/autohome.png) | 汽车之家 | Autohome | [链接](https://apps.apple.com/app/id385919493) | `references/icon-library/car/autohome.png` |
+| ![懂车帝](car/dongchedi.png) | 懂车帝 | Chongqing Vientiane UCAR Technology Co.Ltd. | [链接](https://apps.apple.com/app/id1232131998) | `references/icon-library/car/dongchedi.png` |
+| ![瓜子二手车](car/guazi.png) | 瓜子二手车 | Che Hao Duo Used Automobile Agency (Beijing) Co., Ltd. | [链接](https://apps.apple.com/app/id990531994) | `references/icon-library/car/guazi.png` |
+| ![途虎养车](car/tuhu.png) | 途虎养车 | Shanghai Lantu Information Technology Co., ltd. | [链接](https://apps.apple.com/app/id943708006) | `references/icon-library/car/tuhu.png` |
+| ![蔚来](car/nio.png) | 蔚来 | NIO Co., Ltd | [链接](https://apps.apple.com/app/id1116095987) | `references/icon-library/car/nio.png` |
+
+## 房产家居
+
+| 图标 | 名称 | 厂商 | App Store | 文件 |
+| --- | --- | --- | --- | --- |
+| ![贝壳找房](realestate/beike.png) | 贝壳找房 | Tianjin Xiaowu Information technology co., Ltd. | [链接](https://apps.apple.com/app/id1347663353) | `references/icon-library/realestate/beike.png` |
+| ![安居客](realestate/anjuke.png) | 安居客 | RUITING NETWORK TECHNOLOGY | [链接](https://apps.apple.com/app/id415606289) | `references/icon-library/realestate/anjuke.png` |
+| ![链家](realestate/lianjia.png) | 链家 | beitatong Technology Co., Ltd. | [链接](https://apps.apple.com/app/id405882753) | `references/icon-library/realestate/lianjia.png` |
+| ![自如](realestate/ziroom.png) | 自如 | Beijing Ziroom Information Technology Company Limited | [链接](https://apps.apple.com/app/id685872176) | `references/icon-library/realestate/ziroom.png` |
+| ![土巴兔](realestate/tubatu.png) | 土巴兔 | Tubatu Group Co., Ltd. | [链接](https://apps.apple.com/app/id915299335) | `references/icon-library/realestate/tubatu.png` |
+
+## 天气与效率工具
+
+| 图标 | 名称 | 厂商 | App Store | 文件 |
+| --- | --- | --- | --- | --- |
+| ![墨迹天气](tools/moji.png) | 墨迹天气 | Beijing MojiFengyun Technology Co.,Ltd. | [链接](https://apps.apple.com/app/id434209233) | `references/icon-library/tools/moji.png` |
+| ![彩云天气](tools/caiyun.png) | 彩云天气 | Beijing ColorfulClouds Technology Co., Ltd. | [链接](https://apps.apple.com/app/id847764912) | `references/icon-library/tools/caiyun.png` |
+| ![倒数日](tools/daysmatter.png) | 倒数日 | iDaily Corp. | [链接](https://apps.apple.com/app/id406170251) | `references/icon-library/tools/daysmatter.png` |
+| ![滴答清单](tools/ticktick.png) | 滴答清单 | Appest Limited | [链接](https://apps.apple.com/app/id626144601) | `references/icon-library/tools/ticktick.png` |
+| ![Forest](tools/forest.png) | Forest | SEEKRTECH CO., LTD. | [链接](https://apps.apple.com/app/id866450515) | `references/icon-library/tools/forest.png` |
+| ![番茄ToDo](tools/tomato.png) | 番茄ToDo | Shanghai Paitui Technology Co., Ltd. | [链接](https://apps.apple.com/app/id1242689729) | `references/icon-library/tools/tomato.png` |
+| ![印象笔记](tools/evernote.png) | 印象笔记 | Beijing Yinxiang Biji Technologies Co., Ltd. | [链接](https://apps.apple.com/app/id1356054761) | `references/icon-library/tools/evernote.png` |
+| ![有道云笔记](tools/youdao-note.png) | 有道云笔记 | Hangzhou NetEase Bamboo Mail Technology Co., Ltd. | [链接](https://apps.apple.com/app/id450748070) | `references/icon-library/tools/youdao-note.png` |
+
+## 政务与公共
+
+| 图标 | 名称 | 厂商 | App Store | 文件 |
+| --- | --- | --- | --- | --- |
+| ![交管12123](gov/jiaoguan12123.png) | 交管12123 | Traffic Management Research Institute of the Ministry of Public Security | [链接](https://apps.apple.com/app/id1039727169) | `references/icon-library/gov/jiaoguan12123.png` |
+| ![国家政务服务平台](gov/gov-service.png) | 国家政务服务平台 | General Office of the State Council | [链接](https://apps.apple.com/app/id1462060643) | `references/icon-library/gov/gov-service.png` |
+| ![个人所得税](gov/iit.png) | 个人所得税 | State Administration of Taxation | [链接](https://apps.apple.com/app/id1436002627) | `references/icon-library/gov/iit.png` |
+| ![铁路12306](gov/12306.png) | 铁路12306 | ACADEMY OF RAILWAY SCIENCES CO., ltd. | [链接](https://apps.apple.com/app/id564818797) | `references/icon-library/gov/12306.png` |
+| ![中国移动](gov/chinamobile.png) | 中国移动 | China Mobile Online Services Co., Ltd. | [链接](https://apps.apple.com/app/id583700738) | `references/icon-library/gov/chinamobile.png` |

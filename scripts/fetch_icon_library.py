@@ -17,6 +17,7 @@ BUNDLE_OVERRIDE = {
     'zhihu':         ('com.zhihu.ios', 'cn'),
     'tencent-video': ('com.tencent.qqlivei18n.us', 'us'),
     'didi':          ('com.xiaojukeji.didi', 'cn'),
+    'beike':         ('com.lianjia.beike', 'cn'),
 }
 
 def _get(url):

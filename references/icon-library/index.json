@@ -1626,6 +1626,329 @@
           "file": "references/icon-library/global/tiktok.png"
         }
       ]
+    },
+    {
+      "key": "car",
+      "name": "汽车",
+      "apps": [
+        {
+          "slug": "autohome",
+          "search": "汽车之家",
+          "vendor": "Autohome",
+          "name": "汽车之家",
+          "status": "ok",
+          "trackName": "汽车之家-5亿人都在用的汽车App",
+          "sellerName": "Autohome",
+          "trackId": 385919493,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/31/bb/a531bb61-af1e-97fc-e8f4-19e6e878cd0f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/car/autohome.png"
+        },
+        {
+          "slug": "dongchedi",
+          "search": "懂车帝",
+          "vendor": "ByteDance",
+          "name": "懂车帝",
+          "status": "ok",
+          "trackName": "懂车帝-选买新车二手车",
+          "sellerName": "Chongqing Vientiane UCAR Technology Co.Ltd.",
+          "trackId": 1232131998,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/57/ed/8757ed2f-7518-8a61-7c19-e34ef49b3a94/DCDAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/car/dongchedi.png"
+        },
+        {
+          "slug": "guazi",
+          "search": "瓜子二手车",
+          "vendor": "Cheguwang",
+          "name": "瓜子二手车",
+          "status": "ok",
+          "trackName": "瓜子二手车-买卖二手车上瓜子",
+          "sellerName": "Che Hao Duo Used Automobile Agency (Beijing) Co., Ltd.",
+          "trackId": 990531994,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/1e/86/641e86e0-2f13-ac2b-8357-74cc338eb47c/AppIcon-0-0-1x_U007emarketing-0-8-0-P3-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/car/guazi.png"
+        },
+        {
+          "slug": "tuhu",
+          "search": "途虎养车",
+          "vendor": "Tuhu",
+          "name": "途虎养车",
+          "status": "ok",
+          "trackName": "途虎养车 - 专业汽车保养平台",
+          "sellerName": "Shanghai Lantu Information Technology Co., ltd.",
+          "trackId": 943708006,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/4b/40/294b4060-2caa-824f-b083-3beb191898e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/car/tuhu.png"
+        },
+        {
+          "slug": "nio",
+          "search": "蔚来",
+          "vendor": "NIO",
+          "name": "蔚来",
+          "status": "ok",
+          "trackName": "蔚来",
+          "sellerName": "NIO Co., Ltd",
+          "trackId": 1116095987,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/68/c8/0368c8e5-4147-d62c-cbf9-c724aab76faf/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/car/nio.png"
+        }
+      ]
+    },
+    {
+      "key": "realestate",
+      "name": "房产家居",
+      "apps": [
+        {
+          "slug": "beike",
+          "search": "贝壳找房",
+          "vendor": "KE",
+          "name": "贝壳找房",
+          "status": "ok",
+          "trackName": "贝壳-买房装修新房二手房租房平台",
+          "sellerName": "Tianjin Xiaowu Information technology co., Ltd.",
+          "trackId": 1347663353,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/c6/bf/4bc6bfad-e6dc-171e-0fa7-1ad51c516856/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/realestate/beike.png"
+        },
+        {
+          "slug": "anjuke",
+          "search": "安居客",
+          "vendor": "Anjuke",
+          "name": "安居客",
+          "status": "ok",
+          "trackName": "安居客-买卖二手房新房租房房价装修",
+          "sellerName": "RUITING NETWORK TECHNOLOGY",
+          "trackId": 415606289,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/a3/0e/fda30e80-b39a-6370-0701-d2fcaa24ff83/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/realestate/anjuke.png"
+        },
+        {
+          "slug": "lianjia",
+          "search": "链家",
+          "vendor": "Lianjia",
+          "name": "链家",
+          "status": "ok",
+          "trackName": "链家",
+          "sellerName": "beitatong Technology Co., Ltd.",
+          "trackId": 405882753,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/52/3e/ef523e9a-8151-460c-4fce-6c01ef2f3ace/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/realestate/lianjia.png"
+        },
+        {
+          "slug": "ziroom",
+          "search": "自如",
+          "vendor": "Ziroom",
+          "name": "自如",
+          "status": "ok",
+          "trackName": "自如",
+          "sellerName": "Beijing Ziroom Information Technology Company Limited",
+          "trackId": 685872176,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/df/40/00df4039-702f-77ae-b984-f22638b5ae90/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/realestate/ziroom.png"
+        },
+        {
+          "slug": "tubatu",
+          "search": "土巴兔",
+          "vendor": "Tubatu",
+          "name": "土巴兔",
+          "status": "ok",
+          "trackName": "土巴兔装修-找靠谱装修公司",
+          "sellerName": "Tubatu Group Co., Ltd.",
+          "trackId": 915299335,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/86/59/ec865901-468a-f9e7-8a42-701f8a03db32/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/realestate/tubatu.png"
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "name": "天气与效率工具",
+      "apps": [
+        {
+          "slug": "moji",
+          "search": "墨迹天气",
+          "vendor": "Moji",
+          "name": "墨迹天气",
+          "status": "ok",
+          "trackName": "墨迹天气-让未知可先知",
+          "sellerName": "Beijing MojiFengyun Technology Co.,Ltd.",
+          "trackId": 434209233,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d7/92/7fd79297-010b-e07c-fc1a-b6d40d50e30b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/moji.png"
+        },
+        {
+          "slug": "caiyun",
+          "search": "彩云天气",
+          "vendor": "ColorfulClouds",
+          "name": "彩云天气",
+          "status": "ok",
+          "trackName": "彩云天气-为您预报几点几分下雨",
+          "sellerName": "Beijing ColorfulClouds Technology Co., Ltd.",
+          "trackId": 847764912,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/e8/d9/88e8d91c-3704-57db-a8b0-8a0dcebdefe9/AppIcon-free-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/caiyun.png"
+        },
+        {
+          "slug": "daysmatter",
+          "search": "倒数日",
+          "vendor": "Days Matter",
+          "name": "倒数日",
+          "status": "ok",
+          "trackName": "倒数日 · Days Matter",
+          "sellerName": "iDaily Corp.",
+          "trackId": 406170251,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/e3/60/50e360f4-3c3a-9ca1-ac66-76105c0d0ffb/AppIconDefault-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/daysmatter.png"
+        },
+        {
+          "slug": "ticktick",
+          "search": "滴答清单",
+          "vendor": "TickTick",
+          "name": "滴答清单",
+          "status": "ok",
+          "trackName": "滴答清单: 任务打卡日历番茄钟和时间管理提醒事项",
+          "sellerName": "Appest Limited",
+          "trackId": 626144601,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/13/32/1b13327d-ef98-4ec3-d844-01a14ed75409/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/ticktick.png"
+        },
+        {
+          "slug": "forest",
+          "search": "Forest",
+          "vendor": "Seekrtech",
+          "name": "Forest",
+          "status": "ok",
+          "trackName": "Forest 专注森林 - 番茄钟学习计时器",
+          "sellerName": "SEEKRTECH CO., LTD.",
+          "trackId": 866450515,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/75/e7/b475e7c6-4875-7799-af89-00bdecec56e9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/forest.png"
+        },
+        {
+          "slug": "tomato",
+          "search": "番茄ToDo",
+          "vendor": "Tomato",
+          "name": "番茄ToDo",
+          "status": "ok",
+          "trackName": "番茄ToDo-极简高效自律番茄钟",
+          "sellerName": "Shanghai Paitui Technology Co., Ltd.",
+          "trackId": 1242689729,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/d7/23/ded7234f-7021-d8ef-750b-5d08b1c96123/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/tomato.png"
+        },
+        {
+          "slug": "evernote",
+          "search": "印象笔记",
+          "vendor": "Evernote",
+          "name": "印象笔记",
+          "status": "ok",
+          "trackName": "印象笔记-AI知识库,多端同步,会议录音,清单导图,全域剪藏",
+          "sellerName": "Beijing Yinxiang Biji Technologies Co., Ltd.",
+          "trackId": 1356054761,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/4b/0e/bb4b0e03-8140-1e14-8205-a2b5218f7d30/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/evernote.png"
+        },
+        {
+          "slug": "youdao-note",
+          "search": "有道云笔记",
+          "vendor": "NetEase",
+          "name": "有道云笔记",
+          "status": "ok",
+          "trackName": "有道云笔记-笔记扫描效率办公",
+          "sellerName": "Hangzhou NetEase Bamboo Mail Technology Co., Ltd.",
+          "trackId": 450748070,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/74/d6/e774d626-6bf7-a880-2a45-53081c4faf2c/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/tools/youdao-note.png"
+        }
+      ]
+    },
+    {
+      "key": "gov",
+      "name": "政务与公共",
+      "apps": [
+        {
+          "slug": "jiaoguan12123",
+          "search": "交管12123",
+          "vendor": "Police",
+          "name": "交管12123",
+          "status": "ok",
+          "trackName": "交管12123",
+          "sellerName": "Traffic Management Research Institute of the Ministry of Public Security",
+          "trackId": 1039727169,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/89/9f/14899f3b-f775-7ef3-0e17-7dd3c7a9bc9e/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/gov/jiaoguan12123.png"
+        },
+        {
+          "slug": "gov-service",
+          "search": "国家政务服务平台",
+          "vendor": "Government",
+          "name": "国家政务服务平台",
+          "status": "ok",
+          "trackName": "国家政务服务平台",
+          "sellerName": "General Office of the State Council",
+          "trackId": 1462060643,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e0/9e/bbe09e88-b0e5-ec55-367a-113cb265ddc8/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/gov/gov-service.png"
+        },
+        {
+          "slug": "iit",
+          "search": "个人所得税",
+          "vendor": "Tax",
+          "name": "个人所得税",
+          "status": "ok",
+          "trackName": "个人所得税",
+          "sellerName": "State Administration of Taxation",
+          "trackId": 1436002627,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/15/0b/54150bd8-7ae2-083e-14c1-1e791f066ef8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/gov/iit.png"
+        },
+        {
+          "slug": "12306",
+          "search": "铁路12306",
+          "vendor": "Railway",
+          "name": "铁路12306",
+          "status": "ok",
+          "trackName": "铁路12306",
+          "sellerName": "ACADEMY OF RAILWAY SCIENCES CO., ltd.",
+          "trackId": 564818797,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/05/62/ad056221-9f87-c034-ce27-00c21a921bf3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/gov/12306.png"
+        },
+        {
+          "slug": "chinamobile",
+          "search": "中国移动",
+          "vendor": "China Mobile",
+          "name": "中国移动",
+          "status": "ok",
+          "trackName": "中国移动（手机营业厅）",
+          "sellerName": "China Mobile Online Services Co., Ltd.",
+          "trackId": 583700738,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/gov/chinamobile.png"
+        }
+      ]
     }
   ]
 }

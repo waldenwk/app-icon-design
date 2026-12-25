@@ -85,7 +85,7 @@ metadata:
 
 ## 图标参考库（主流产品）
 
-`references/icon-library/` 内置 **14 个品类、118 个主流 App 官方图标**，用于设计前的品类惯例研究。
+`references/icon-library/` 内置 **18 个品类、141 个主流 App 官方图标**，用于设计前的品类惯例研究。
 
 ### 怎么用
 
@@ -100,6 +100,7 @@ metadata:
 
 | 文件 | 用途 |
 | --- | --- |
+| `references/icon-library/README.md` | 参考库完整说明（字段、更新、合规） |
 | `references/icon-library/viewer.html` | 可视化查看（搜索、品类筛选、深/浅底切换） |
 | `references/icon-library/catalog.md` | 清单表格（名称、厂商、App Store 链接） |
 | `references/icon-library/index.json` | 结构化数据（trackId、bundleId、源 URL） |
