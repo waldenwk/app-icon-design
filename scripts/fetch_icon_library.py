@@ -18,6 +18,14 @@ BUNDLE_OVERRIDE = {
     'tencent-video': ('com.tencent.qqlivei18n.us', 'us'),
     'didi':          ('com.xiaojukeji.didi', 'cn'),
     'beike':         ('com.lianjia.beike', 'cn'),
+    'boqii':         ('com.boqii.BoqiiMallPro', 'cn'),
+    'liulishuo':     ('com.liulishuo.engzo2', 'cn'),
+    'imtoken':       ('im.token.app', 'us'),
+    'cudi':          ('com.cotticoffee.cotticlient', 'cn'),
+    'textastic':     ('com.textasticapp.textastic-universal', 'us'),
+    'working-copy':  ('com.appliedphasor.working-copy', 'us'),
+    'koder':         ('com.remuzlab.koder', 'us'),
+    'pinterest':     ('pinterest', 'us'),
 }
 
 def _get(url):

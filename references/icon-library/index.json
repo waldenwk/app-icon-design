@@ -1949,6 +1949,1716 @@
           "file": "references/icon-library/gov/chinamobile.png"
         }
       ]
+    },
+    {
+      "key": "parenting",
+      "name": "母婴亲子",
+      "apps": [
+        {
+          "slug": "babytree",
+          "search": "宝宝树",
+          "vendor": "Babytree",
+          "name": "宝宝树",
+          "status": "ok",
+          "trackName": "宝宝树孕育-经期备孕怀孕妈妈育儿AI管家",
+          "sellerName": "Babytree Inc.",
+          "trackId": 523063187,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/b4/61/01b46146-6cba-b7cf-fdbf-37b6df968e50/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/parenting/babytree.png"
+        },
+        {
+          "slug": "qinbao",
+          "search": "亲宝宝",
+          "vendor": "Qinbao",
+          "name": "亲宝宝",
+          "status": "ok",
+          "trackName": "亲宝宝-记录成长,科学育儿",
+          "sellerName": "Dianwang (Beijing) Cloud Computing Co., Ltd.",
+          "trackId": 672984826,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/b4/58/40b4580c-c30f-c0c8-573a-8fcd4e23260a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/parenting/qinbao.png"
+        },
+        {
+          "slug": "mama",
+          "search": "妈妈网",
+          "vendor": "Mama",
+          "name": "妈妈网",
+          "status": "ok",
+          "trackName": "妈妈网孕育-孕妇怀孕期管家和母婴备孕助手",
+          "sellerName": "Guangzhou Shengcheng Mama Network Technology Co., Ltd.",
+          "trackId": 881419775,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/26/5a/02265ac5-f587-f786-9e6d-750592988dcf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/parenting/mama.png"
+        },
+        {
+          "slug": "baobao-zhidao",
+          "search": "宝宝知道",
+          "vendor": "Baidu",
+          "name": "宝宝知道",
+          "status": "ok",
+          "trackName": "宝宝知道-孕妈早教好帮手",
+          "sellerName": "Changsha Fengge Network Technology Co.,Ltd.",
+          "trackId": 6478378358,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/a5/d6/ac/a5d6ac90-495e-faca-ef0a-7f2e8a0f648c/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+          "file": "references/icon-library/parenting/baobao-zhidao.png"
+        },
+        {
+          "slug": "kaishu",
+          "search": "凯叔讲故事",
+          "vendor": "Kaishu",
+          "name": "凯叔讲故事",
+          "status": "ok",
+          "trackName": "凯叔讲故事—儿童睡前故事大全",
+          "sellerName": "Beijing Kaisheng Culture Media Co., Ltd.",
+          "trackId": 998790080,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/62/4a/d8624a63-0799-13b6-6c7c-3f7bfd1cbaa8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/parenting/kaishu.png"
+        }
+      ]
+    },
+    {
+      "key": "healthcare",
+      "name": "医疗健康",
+      "apps": [
+        {
+          "slug": "dxy",
+          "search": "丁香医生",
+          "vendor": "DXY",
+          "name": "丁香医生",
+          "status": "ok",
+          "trackName": "丁香医生 - 三甲医生在线问",
+          "sellerName": "Hangzhou Dingxiang Health Management Co., Ltd.",
+          "trackId": 911261462,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/3e/dd/e73edd0a-ac88-b18d-632f-750d64877142/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/healthcare/dxy.png"
+        },
+        {
+          "slug": "haodf",
+          "search": "好大夫在线",
+          "vendor": "Haodf",
+          "name": "好大夫在线",
+          "status": "ok",
+          "trackName": "好大夫在线",
+          "sellerName": "Beijing Xinyi Qiangguo Technology Co., Limited",
+          "trackId": 919502358,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/d9/d9/5dd9d936-0b77-6b39-e347-1190e9f90b67/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/healthcare/haodf.png"
+        },
+        {
+          "slug": "weDoctor",
+          "search": "微医",
+          "vendor": "WeDoctor",
+          "name": "微医",
+          "status": "ok",
+          "trackName": "微医-互联网医院",
+          "sellerName": "Hangzhou We Doctor Health Technology Co., Ltd.",
+          "trackId": 595277934,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/05/6f/8b056f2c-0548-4129-f831-6f5636ed9596/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/healthcare/weDoctor.png"
+        },
+        {
+          "slug": "pingan-doctor",
+          "search": "平安好医生",
+          "vendor": "Ping An Good Doctor",
+          "name": "平安好医生",
+          "status": "ok",
+          "trackName": "平安好医生-在线问医生",
+          "sellerName": "Ping An Health Cloud Company Limited",
+          "trackId": 1552354076,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d9/5e/22d95ef6-19e1-707a-3e37-8fc9671da415/AppIconUser-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/healthcare/pingan-doctor.png"
+        },
+        {
+          "slug": "jd-health",
+          "search": "京东健康",
+          "vendor": "JD Health",
+          "name": "京东健康",
+          "status": "ok",
+          "trackName": "京东健康-看病买药 就上京东",
+          "sellerName": "BEIJING JINGDONG 360 DU E-COMMERCE LTD.",
+          "trackId": 1498018017,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/72/be/2f72be6d-f4ef-4283-1010-202e52aba704/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/healthcare/jd-health.png"
+        }
+      ]
+    },
+    {
+      "key": "jobs",
+      "name": "招聘求职",
+      "apps": [
+        {
+          "slug": "boss",
+          "search": "BOSS直聘",
+          "vendor": "Kanzhun",
+          "name": "BOSS直聘",
+          "status": "ok",
+          "trackName": "BOSS直聘-招聘求职找工作招人",
+          "sellerName": "Beijing China Product Bo Farce Network Technology Co., Ltd.",
+          "trackId": 887314963,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/35/88/5d358816-dc73-9e16-4e7f-6b59cbac7ea6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/jobs/boss.png"
+        },
+        {
+          "slug": "zhaopin",
+          "search": "智联招聘",
+          "vendor": "Zhaopin",
+          "name": "智联招聘",
+          "status": "ok",
+          "trackName": "智联招聘-招聘找工作求职招人软件",
+          "sellerName": "Beijing Zhiliansanke Talent Service Co., Ltd.",
+          "trackId": 488033535,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/73/7b/3e737b96-8416-00e8-ffaa-2b06d78acfb4/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/jobs/zhaopin.png"
+        },
+        {
+          "slug": "51job",
+          "search": "前程无忧",
+          "vendor": "51job",
+          "name": "前程无忧",
+          "status": "ok",
+          "trackName": "前程无忧51Job-求职招聘找工作",
+          "sellerName": "QIANJIN NETWORK INFORMATION TECHNOLOGY (SHANGHAI) CO,LTD.",
+          "trackId": 415443644,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/3f/d7/493fd7c7-48b6-38c8-39d5-23888e81ef83/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/jobs/51job.png"
+        },
+        {
+          "slug": "liepin",
+          "search": "猎聘",
+          "vendor": "Liepin",
+          "name": "猎聘",
+          "status": "ok",
+          "trackName": "猎聘-专业招聘App",
+          "sellerName": "TD Elite (Tianjin) Information Technology Co., Limited",
+          "trackId": 540996859,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/16/d4/1a16d428-c813-3069-273a-9cce93f6692e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/jobs/liepin.png"
+        },
+        {
+          "slug": "maimai",
+          "search": "脉脉",
+          "vendor": "Maimai",
+          "name": "脉脉",
+          "status": "ok",
+          "trackName": "脉脉-AI时代的求职招聘平台",
+          "sellerName": "Beijing Taoyou Tianxia Tech. Co., Ltd.",
+          "trackId": 718659370,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/45/85/9645857c-d4cd-f4dd-1c22-f429540cd9fc/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/jobs/maimai.png"
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "name": "美食下厨",
+      "apps": [
+        {
+          "slug": "xiachufang",
+          "search": "下厨房",
+          "vendor": "Xiachufang",
+          "name": "下厨房",
+          "status": "ok",
+          "trackName": "下厨房-美食菜谱",
+          "sellerName": "Beijing Xiachufang Technology Co.,Ltd.",
+          "trackId": 460979760,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/76/c0/6d76c039-6ad0-895b-1b9b-c3e70ece5945/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/food/xiachufang.png"
+        },
+        {
+          "slug": "douguo",
+          "search": "豆果美食",
+          "vendor": "Douguo",
+          "name": "豆果美食",
+          "status": "ok",
+          "trackName": "豆果美食-菜谱食谱视频菜谱大全",
+          "sellerName": "Douguo Inc.",
+          "trackId": 434212566,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/f8/a2/0ff8a28a-689f-3ace-8f45-039a0fbe64f3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/food/douguo.png"
+        },
+        {
+          "slug": "lanfan",
+          "search": "懒饭",
+          "vendor": "Lanfan",
+          "name": "懒饭",
+          "status": "ok",
+          "trackName": "懒饭 - 厨房里的美食指南",
+          "sellerName": "Beijing Xiachufang Technology Co.,Ltd.",
+          "trackId": 1377082167,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/69/c7/5669c7f7-e9cf-3647-2f52-3a8afea871fb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/food/lanfan.png"
+        },
+        {
+          "slug": "meishijie",
+          "search": "美食杰",
+          "vendor": "Meishijie",
+          "name": "美食杰",
+          "status": "ok",
+          "trackName": "美食杰-视频菜谱大全",
+          "sellerName": "Beijing MeiShiJie Information Technology Co.,Ltd.",
+          "trackId": 399423833,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/f3/95/cbf39555-083a-dc62-9316-2824c1f02564/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/food/meishijie.png"
+        },
+        {
+          "slug": "caipu",
+          "search": "菜谱大全",
+          "vendor": "Caipu",
+          "name": "菜谱大全",
+          "status": "ok",
+          "trackName": "菜谱大全–小白学做菜做饭助手",
+          "sellerName": "Beijing Youyi Interaction Science and Technology Co.,Ltd",
+          "trackId": 1133056767,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/14/03/081403b7-a77b-66f2-4ebc-7b6ddae79cd5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/food/caipu.png"
+        }
+      ]
+    },
+    {
+      "key": "travel",
+      "name": "旅行攻略",
+      "apps": [
+        {
+          "slug": "mafengwo",
+          "search": "马蜂窝",
+          "vendor": "Mafengwo",
+          "name": "马蜂窝",
+          "status": "ok",
+          "trackName": "马蜂窝-全球旅游攻略,旅行度假酒店预订",
+          "sellerName": "Beijing Mafengwo Network Technology Co.,Ltd.",
+          "trackId": 406596432,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/7f/09/c47f098d-893a-420a-1f86-fd69c7e1a1d0/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/travel/mafengwo.png"
+        },
+        {
+          "slug": "qyer",
+          "search": "穷游",
+          "vendor": "Qyer",
+          "name": "穷游",
+          "status": "ok",
+          "trackName": "穷游",
+          "sellerName": "QYER Inc",
+          "trackId": 563467866,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/7b/33/b47b330c-0b2a-d5a0-1074-4d12319af62c/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/travel/qyer.png"
+        },
+        {
+          "slug": "tuniu",
+          "search": "途牛",
+          "vendor": "Tuniu",
+          "name": "途牛",
+          "status": "ok",
+          "trackName": "途牛旅游 - 机票0搭售",
+          "sellerName": "Tuniu Co. Ltd",
+          "trackId": 447313708,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/06/7e/80067edc-3125-0472-7a23-92cd07c098c5/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/travel/tuniu.png"
+        },
+        {
+          "slug": "fliggy",
+          "search": "飞猪",
+          "vendor": "Fliggy",
+          "name": "飞猪",
+          "status": "ok",
+          "trackName": "飞猪旅行-机票酒店火车票门票轻松预订",
+          "sellerName": "Hangzhou Taomei Aviation Service Co., Ltd.",
+          "trackId": 453691481,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/3d/e9/943de904-dfb3-d7e2-13fa-e115727f1a50/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/travel/fliggy.png"
+        },
+        {
+          "slug": "muniao",
+          "search": "木鸟民宿",
+          "vendor": "Muniao",
+          "name": "木鸟民宿",
+          "status": "ok",
+          "trackName": "木鸟民宿-特色民宿,旅游住宿,订短租日租房",
+          "sellerName": "Beijing IUE Technology Co., Ltd.",
+          "trackId": 897856006,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/56/e1/2256e134-2cca-5d3b-b562-acf7ef62d6ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/travel/muniao.png"
+        }
+      ]
+    },
+    {
+      "key": "outdoor",
+      "name": "运动户外",
+      "apps": [
+        {
+          "slug": "codoon",
+          "search": "咕咚",
+          "vendor": "Codoon",
+          "name": "咕咚",
+          "status": "ok",
+          "trackName": "咕咚-跑步骑行健走训练马拉松赛事活动",
+          "sellerName": "Chengdu Ledong Information & Technology Co., Ltd.",
+          "trackId": 453480684,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/56/1c/ef561c4a-6841-3ab9-ce45-8a876e6935b2/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/outdoor/codoon.png"
+        },
+        {
+          "slug": "yuedongquan",
+          "search": "悦动圈",
+          "vendor": "Yuedongquan",
+          "name": "悦动圈",
+          "status": "ok",
+          "trackName": "悦动圈",
+          "sellerName": "Hangzhou Jiazhao Xinghang Technology Co., Ltd",
+          "trackId": 6737120576,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/9e/5c/8a9e5c44-8db4-da0a-2aa3-95985bed01a3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/outdoor/yuedongquan.png"
+        },
+        {
+          "slug": "daily-yoga",
+          "search": "每日瑜伽",
+          "vendor": "Daily Yoga",
+          "name": "每日瑜伽",
+          "status": "ok",
+          "trackName": "每日瑜伽-专业的瑜伽普拉提健身塑形APP",
+          "sellerName": "Daily Yoga Culture Technology Co., Ltd.",
+          "trackId": 540679302,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/53/0a/be530ace-e4e6-e85a-9cf9-0f113f9d5502/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/outdoor/daily-yoga.png"
+        },
+        {
+          "slug": "xunji",
+          "search": "训记",
+          "vendor": "Xunji",
+          "name": "训记",
+          "status": "ok",
+          "trackName": "训记 - 训练计划专家",
+          "sellerName": "XUNJI TECHNOLOGY LIMITED",
+          "trackId": 1464915553,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/15/1c/53151c81-7e8c-4b73-a3e0-46fb1ff3ed10/AppIcon-1-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/outdoor/xunji.png"
+        }
+      ]
+    },
+    {
+      "key": "pet",
+      "name": "宠物",
+      "apps": [
+        {
+          "slug": "boqii",
+          "search": "波奇宠物",
+          "vendor": "Boqii",
+          "name": "波奇宠物",
+          "status": "ok",
+          "trackName": "波奇宠物-精选全球宠物用品商城",
+          "sellerName": "Guangcheng(Shanghai) Information Technology Co., Ltd",
+          "trackId": 1398653068,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/4b/56/3c4b56f2-61f5-57a8-935e-038ed0fd8216/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/pet/boqii.png"
+        },
+        {
+          "slug": "epet",
+          "search": "E宠商城",
+          "vendor": "Epet",
+          "name": "E宠商城",
+          "status": "ok",
+          "trackName": "E宠-健康帮手",
+          "sellerName": "Chongqing Epet Technology Co., Ltd.",
+          "trackId": 743561019,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/7b/ff/f37bff5a-3f1c-6092-b077-714e05793b41/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/pet/epet.png"
+        },
+        {
+          "slug": "petkit",
+          "search": "小佩宠物",
+          "vendor": "PetKit",
+          "name": "小佩宠物",
+          "status": "ok",
+          "trackName": "小佩宠物",
+          "sellerName": "Mantas (shanghai) Network Technology Co., Ltd",
+          "trackId": 850263595,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/b0/94/2db094d2-11f1-e7c3-2f78-b83449df2aca/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/pet/petkit.png"
+        },
+        {
+          "slug": "youchong",
+          "search": "有宠",
+          "vendor": "YouChong",
+          "name": "有宠",
+          "status": "ok",
+          "trackName": "有宠-记录美好养宠生活",
+          "sellerName": "Beijing Huangchongchong Technology Co., Ltd.",
+          "trackId": 6462866433,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/12/9e/e0/129ee09d-2c2f-7637-861b-42dc79cc5169/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+          "file": "references/icon-library/pet/youchong.png"
+        },
+        {
+          "slug": "zhuadada",
+          "search": "爪搭搭",
+          "vendor": "Chongda",
+          "name": "爪搭搭",
+          "status": "ok",
+          "trackName": "爪搭搭-宠物记录与日常提醒，养猫养狗成长管家",
+          "sellerName": "Shanghai Chongda Technology Service Co., Ltd",
+          "trackId": 6753718891,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/cf/a8/c6cfa8c3-a3f2-c9f5-b989-528a0f1d6a60/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/pet/zhuadada.png"
+        }
+      ]
+    },
+    {
+      "key": "trendy",
+      "name": "潮流",
+      "apps": [
+        {
+          "slug": "shihuo",
+          "search": "识货",
+          "vendor": "Poizon",
+          "name": "识货",
+          "status": "ok",
+          "trackName": "识货-购物之前要识货",
+          "sellerName": "Shanghai Shizhi Information Technology Co., Ltd.",
+          "trackId": 875177200,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/63/e3/0163e3b1-8c09-ffe4-d6c3-d0d2f8340212/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/trendy/shihuo.png"
+        },
+        {
+          "slug": "yoho",
+          "search": "有货",
+          "vendor": "Yoho",
+          "name": "有货",
+          "status": "ok",
+          "trackName": "有货UCARGO",
+          "sellerName": "Zhejiang Best Technology Co., Ltd.",
+          "trackId": 1419946240,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/62/9d/fd629d8c-2d72-2a63-2895-22618e4ebcf6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/trendy/yoho.png"
+        },
+        {
+          "slug": "weidian",
+          "search": "微店",
+          "vendor": "Weidian",
+          "name": "微店",
+          "status": "ok",
+          "trackName": "微店",
+          "sellerName": "Beijing Koudai Technology Co., Ltd.",
+          "trackId": 860384719,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/47/c3/d847c32d-dd64-f72f-aa89-1ff46e381b42/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/trendy/weidian.png"
+        },
+        {
+          "slug": "nice",
+          "search": "Nice",
+          "vendor": "Nice",
+          "name": "Nice",
+          "status": "ok",
+          "trackName": "潮流玩艺",
+          "sellerName": "Nice App Mobile Technology Co., Ltd.",
+          "trackId": 6759085729,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/86/9c/bc869c0d-fcc0-1df3-d019-14d27118537c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/trendy/nice.png"
+        },
+        {
+          "slug": "stockx",
+          "search": "StockX",
+          "vendor": "StockX",
+          "name": "StockX",
+          "country": "us",
+          "status": "ok",
+          "trackName": "StockX: Live Marketplace",
+          "sellerName": "StockX LLC",
+          "trackId": 881599819,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/66/88/3b668889-216f-92a5-a4f0-67c105ac57e2/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/trendy/stockx.png"
+        }
+      ]
+    },
+    {
+      "key": "webnovel",
+      "name": "网文阅读",
+      "apps": [
+        {
+          "slug": "fanqie",
+          "search": "番茄小说",
+          "vendor": "ByteDance",
+          "name": "番茄小说",
+          "status": "ok",
+          "trackName": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+          "sellerName": "Beijing Zhending Technology Co., Ltd.",
+          "trackId": 1468454200,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/ad/d1/88add10c-c0a9-ed50-072c-5c1b7651488a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/webnovel/fanqie.png"
+        },
+        {
+          "slug": "qimao",
+          "search": "七猫小说",
+          "vendor": "Qimao",
+          "name": "七猫小说",
+          "status": "ok",
+          "trackName": "七猫小说-看小说电子书的阅读神器",
+          "sellerName": "Shanghai Seven-Cat Culture Media Co.,Ltd.",
+          "trackId": 1387717110,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/aa/e7/0daae7a2-9a69-fb8e-180a-d12106715d70/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/webnovel/qimao.png"
+        },
+        {
+          "slug": "qidian",
+          "search": "起点读书",
+          "vendor": "Tencent",
+          "name": "起点读书",
+          "status": "ok",
+          "trackName": "起点读书-看小说听书的阅读神器",
+          "sellerName": "Shanghai Xuan Ting Entertainment Information & technology CO.,LTD",
+          "trackId": 534174796,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/6f/60/7d6f60c8-1aa8-416b-660a-d87aa6ba0deb/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/webnovel/qidian.png"
+        },
+        {
+          "slug": "jinjiang",
+          "search": "晋江",
+          "vendor": "Jinjiang",
+          "name": "晋江",
+          "status": "ok",
+          "trackName": "晋江小说阅读-晋江文学城",
+          "sellerName": "Jinjiang Original Technology Co., Ltd.",
+          "trackId": 966807283,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/82/f5/cc82f53e-eaef-90bb-6f77-7b69d338c6ec/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/webnovel/jinjiang.png"
+        },
+        {
+          "slug": "zhangyue",
+          "search": "掌阅",
+          "vendor": "iReader",
+          "name": "掌阅",
+          "status": "ok",
+          "trackName": "掌阅 - 引领品质阅读",
+          "sellerName": "IReader Technology Co., Ltd.",
+          "trackId": 463150061,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/55/59/5c55592b-e4cd-ea95-8e72-41f722d47a7b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/webnovel/zhangyue.png"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "name": "动漫",
+      "apps": [
+        {
+          "slug": "tencent-comic",
+          "search": "腾讯动漫",
+          "vendor": "Tencent",
+          "name": "腾讯动漫",
+          "status": "ok",
+          "trackName": "腾讯动漫",
+          "sellerName": "Tencent Technology (Shanghai) Company Limited",
+          "trackId": 569387346,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/68/fd/bf68fd83-f22b-af63-2a2b-6d4d35bded3a/AppIcon-0-1x_U007emarketing-0-8-0-0-sRGB-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/anime/tencent-comic.png"
+        },
+        {
+          "slug": "dongman",
+          "search": "咚漫漫画",
+          "vendor": "Naver",
+          "name": "咚漫漫画",
+          "status": "ok",
+          "trackName": "咚漫漫画-漫画人都爱的漫画之家",
+          "sellerName": "Dongman Entertainment Corporation",
+          "trackId": 1168836057,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/90/8b/12908b5f-e4aa-08ca-4c39-c253592296a9/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/anime/dongman.png"
+        },
+        {
+          "slug": "bili-comic",
+          "search": "哔哩哔哩漫画",
+          "vendor": "Bilibili",
+          "name": "哔哩哔哩漫画",
+          "status": "ok",
+          "trackName": "哔哩哔哩漫画-看漫画小说大全",
+          "sellerName": "Shanghai Hehehe Culture Communication Co.,Ltd",
+          "trackId": 1426252715,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/2b/56/d92b5628-a072-2743-e46e-4f6850440701/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/anime/bili-comic.png"
+        },
+        {
+          "slug": "vomic",
+          "search": "vomic漫",
+          "vendor": "vomic",
+          "name": "vomic漫",
+          "status": "ok",
+          "trackName": "vomic漫-短漫 看漫 找漫 评漫 漫单",
+          "sellerName": "Hang Zhou Wo Te Network Technology Company",
+          "trackId": 6702025219,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/c2/e1/b3c2e1a1-8b44-9584-b158-c247df6b2c02/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/anime/vomic.png"
+        }
+      ]
+    },
+    {
+      "key": "browser",
+      "name": "浏览器",
+      "apps": [
+        {
+          "slug": "uc-browser",
+          "search": "UC浏览器",
+          "vendor": "Alibaba",
+          "name": "UC浏览器",
+          "status": "ok",
+          "trackName": "UC浏览器-随心搜·畅快看",
+          "sellerName": "UCWeb Mobile Private Limited",
+          "trackId": 586871187,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/5c/ac/c55cac09-59a0-0e08-97e3-09d657bd8318/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/browser/uc-browser.png"
+        },
+        {
+          "slug": "qq-browser",
+          "search": "QQ浏览器",
+          "vendor": "Tencent",
+          "name": "QQ浏览器",
+          "status": "ok",
+          "trackName": "QQ浏览器-腾讯AI浏览器",
+          "sellerName": "Tencent Technology (Shenzhen) Company Limited",
+          "trackId": 370139302,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/88/68/b68868c9-0967-95eb-3a42-10eed48ccd7c/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/browser/qq-browser.png"
+        },
+        {
+          "slug": "chrome",
+          "search": "Chrome",
+          "vendor": "Google",
+          "name": "Chrome",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Google Chrome",
+          "sellerName": "Google LLC",
+          "trackId": 535886823,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/73/13/9d73139c-5b2b-1196-dfb9-29c1defe095e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/browser/chrome.png"
+        },
+        {
+          "slug": "via",
+          "search": "Via",
+          "vendor": "Via",
+          "name": "Via",
+          "status": "ok",
+          "trackName": "Via 浏览器",
+          "sellerName": "亚锋 涂",
+          "trackId": 1639085829,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/3d/0c/643d0cbe-1a45-8b9c-5003-e862070b2788/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/browser/via.png"
+        },
+        {
+          "slug": "alook",
+          "search": "Alook",
+          "vendor": "Alook",
+          "name": "Alook",
+          "status": "ok",
+          "trackName": "Alook浏览器 - 8倍速",
+          "sellerName": "Baoding Lehuo Network Technology Co., Ltd.",
+          "trackId": 1261944766,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/8f/b5/d88fb529-5064-2f01-5ca3-32ed6a9e115b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/browser/alook.png"
+        }
+      ]
+    },
+    {
+      "key": "cloudmail",
+      "name": "邮箱与网盘",
+      "apps": [
+        {
+          "slug": "qq-mail",
+          "search": "QQ邮箱",
+          "vendor": "Tencent",
+          "name": "QQ邮箱",
+          "status": "ok",
+          "trackName": "QQ邮箱",
+          "sellerName": "Tencent Technology (Shenzhen) Company Limited",
+          "trackId": 473225145,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/d7/9c/97d79cbe-6b3c-f8d7-b688-4f831e9f1293/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/cloudmail/qq-mail.png"
+        },
+        {
+          "slug": "netease-mail",
+          "search": "网易邮箱大师",
+          "vendor": "NetEase",
+          "name": "网易邮箱大师",
+          "status": "ok",
+          "trackName": "网易邮箱大师-AI智能邮件助理",
+          "sellerName": "NetEase (Hangzhou) Network Co., Ltd.",
+          "trackId": 897003024,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/a9/6a/b7a96a14-b7dd-d5c5-7410-913cba8c84e2/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/cloudmail/netease-mail.png"
+        },
+        {
+          "slug": "aliyun-drive",
+          "search": "阿里云盘",
+          "vendor": "Alibaba",
+          "name": "阿里云盘",
+          "status": "ok",
+          "trackName": "阿里云盘",
+          "sellerName": "Hangzhou DuanquNetwork Media Technology Co., Ltd.",
+          "trackId": 1494661473,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/3a/e9/393ae92d-ab7a-5347-a52a-8a6a4336c08e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/cloudmail/aliyun-drive.png"
+        },
+        {
+          "slug": "nutstore",
+          "search": "坚果云",
+          "vendor": "Nutstore",
+          "name": "坚果云",
+          "status": "ok",
+          "trackName": "坚果云-团队必备办公网盘",
+          "sellerName": "Yicun Network Technology Co. Ltd.",
+          "trackId": 444442371,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/bf/39/a3bf392e-dd82-f88a-ce01-8c90298bf096/AppIconLiquid-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/cloudmail/nutstore.png"
+        },
+        {
+          "slug": "dropbox",
+          "search": "Dropbox",
+          "vendor": "Dropbox",
+          "name": "Dropbox",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Dropbox: Cloud Storage Backup",
+          "sellerName": "Dropbox, Inc.",
+          "trackId": 327630330,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/9d/6d/e19d6d33-1136-9099-83b5-671a270a9bf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/cloudmail/dropbox.png"
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "name": "体育",
+      "apps": [
+        {
+          "slug": "migu",
+          "search": "咪咕视频",
+          "vendor": "Migu",
+          "name": "咪咕视频",
+          "status": "ok",
+          "trackName": "咪咕视频-上咪咕看CBA",
+          "sellerName": "MIGU Video Co. Ltd",
+          "trackId": 787130974,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/93/17/7b9317a0-7c29-3417-fe53-2a40ab9256d6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/sports/migu.png"
+        },
+        {
+          "slug": "yangshipin",
+          "search": "央视频",
+          "vendor": "CCTV",
+          "name": "央视频",
+          "status": "ok",
+          "trackName": "央视频",
+          "sellerName": "Yangshipin.cn",
+          "trackId": 1479814602,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/9e/5c/9b9e5c29-ca7b-0dda-6168-605b83c4d797/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/sports/yangshipin.png"
+        },
+        {
+          "slug": "xuexi",
+          "search": "学习强国",
+          "vendor": "Xuexi",
+          "name": "学习强国",
+          "status": "ok",
+          "trackName": "学习强国",
+          "sellerName": "The Publicity and Public Opinion Research Center",
+          "trackId": 1426355645,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2f/88/a62f8840-8d3e-f54b-89b2-86781b7a3a2c/StudyAppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/sports/xuexi.png"
+        },
+        {
+          "slug": "china-sports",
+          "search": "中国体育",
+          "vendor": "China Sports",
+          "name": "中国体育",
+          "status": "ok",
+          "trackName": "中国体育",
+          "sellerName": "Nucom Online (Beijing) Information Technology Co., Ltd.",
+          "trackId": 1064012897,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/81/64/9e8164e1-301c-f726-73fa-07a75070400f/CNSports-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/sports/china-sports.png"
+        }
+      ]
+    },
+    {
+      "key": "coffee",
+      "name": "咖啡与新消费",
+      "apps": [
+        {
+          "slug": "luckin",
+          "search": "瑞幸咖啡",
+          "vendor": "luckin",
+          "name": "瑞幸咖啡",
+          "status": "ok",
+          "trackName": "瑞幸咖啡",
+          "sellerName": "Beijing Luckin Coffee Co., Ltd",
+          "trackId": 1296749505,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/8c/fe/fe8cfed3-1b96-e18a-7c18-fbf16fcd5f1c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/coffee/luckin.png"
+        },
+        {
+          "slug": "starbucks",
+          "search": "星巴克",
+          "vendor": "Starbucks",
+          "name": "星巴克",
+          "status": "ok",
+          "trackName": "星巴克中国",
+          "sellerName": "Starbucks Coffee Company",
+          "trackId": 499819758,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/a7/7b/7ca77b77-1445-01c3-d2b6-35e63f27cf12/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/coffee/starbucks.png"
+        },
+        {
+          "slug": "heytea",
+          "search": "喜茶",
+          "vendor": "HEYTEA",
+          "name": "喜茶",
+          "status": "ok",
+          "trackName": "喜茶GO",
+          "sellerName": "Shenzhen Meixixi Catering Management Co., Ltd.",
+          "trackId": 1412534170,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/ef/e1/43efe1bd-41ca-8ccc-eade-b737d9edf5fa/AppIcon-883d6ca2-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/coffee/heytea.png"
+        },
+        {
+          "slug": "cudi",
+          "search": "库迪咖啡",
+          "vendor": "Cotti",
+          "name": "库迪咖啡",
+          "status": "ok",
+          "country": "cn",
+          "trackName": "库迪咖啡",
+          "sellerName": "Kudi Management (suzhou) Co., Ltd",
+          "trackId": 1661236690,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1b/7a/f81b7ae6-1134-049a-0229-2d4ebc69d5cd/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/coffee/cudi.png"
+        },
+        {
+          "slug": "mixue",
+          "search": "蜜雪冰城",
+          "vendor": "Mixue",
+          "name": "蜜雪冰城",
+          "status": "ok",
+          "trackName": "蜜雪冰城-高质平价",
+          "sellerName": "Zhengzhou Baodao Technology Co., Ltd.",
+          "trackId": 1504835619,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/95/df/f895dfa0-1bb4-10e6-ead1-40b5dae130c3/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/coffee/mixue.png"
+        }
+      ]
+    },
+    {
+      "key": "retail",
+      "name": "商超零售",
+      "apps": [
+        {
+          "slug": "hema",
+          "search": "盒马",
+          "vendor": "Hema",
+          "name": "盒马",
+          "status": "ok",
+          "trackName": "盒马 - 鲜美生活",
+          "sellerName": "Shanghai Heli Network Technical Service Co., Ltd.",
+          "trackId": 1063183999,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/1f/0a/ee1f0ad2-bc43-0b91-ef5e-225c3cb4af3b/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/retail/hema.png"
+        },
+        {
+          "slug": "sams",
+          "search": "山姆会员店",
+          "vendor": "Walmart",
+          "name": "山姆会员店",
+          "status": "ok",
+          "trackName": "山姆会员商店",
+          "sellerName": "Walmart (China) Holding Co.,Ltd",
+          "trackId": 818237113,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/f4/e1/00f4e1e0-70f2-d3a1-33bd-e133fb35b52f/AppIcon-1x_U007emarketing-0-5-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/retail/sams.png"
+        },
+        {
+          "slug": "walmart",
+          "search": "沃尔玛",
+          "vendor": "Walmart",
+          "name": "沃尔玛",
+          "status": "ok",
+          "trackName": "沃尔玛",
+          "sellerName": "Walmart (China) Holding Co.,Ltd",
+          "trackId": 6737541723,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/32/0e/6f320ee3-dec6-2d91-1e58-dca1f698ea74/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/retail/walmart.png"
+        },
+        {
+          "slug": "yonghui",
+          "search": "永辉超市",
+          "vendor": "Yonghui",
+          "name": "永辉超市",
+          "status": "ok",
+          "trackName": "永辉线上超市",
+          "sellerName": "Yong Hui Yun Chuang Science and Technology Co., Ltd.",
+          "trackId": 1061504496,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/6a/d3/2b6ad34c-c567-10e5-04af-62c433396542/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/retail/yonghui.png"
+        },
+        {
+          "slug": "pupu",
+          "search": "朴朴超市",
+          "vendor": "Pupu",
+          "name": "朴朴超市",
+          "status": "ok",
+          "trackName": "朴朴超市-30分钟快送",
+          "sellerName": "Fuzhou Pupu E-Commerce Co., Ltd",
+          "trackId": 1144025167,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/22/5b/af225bb1-2a25-be68-53bc-9ac626ec69d1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/retail/pupu.png"
+        }
+      ]
+    },
+    {
+      "key": "logistics",
+      "name": "物流快递",
+      "apps": [
+        {
+          "slug": "jd-logistics",
+          "search": "京东物流",
+          "vendor": "JD Logistics",
+          "name": "京东物流",
+          "status": "ok",
+          "trackName": "京东快递-又快又准",
+          "sellerName": "Beijing Jingbangda Trading Co., Ltd.",
+          "trackId": 1550540905,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/d8/cb/40d8cb46-0ce5-1216-5fc8-9af6155cca8f/NewJDLAppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/logistics/jd-logistics.png"
+        },
+        {
+          "slug": "cainiao",
+          "search": "菜鸟",
+          "vendor": "Cainiao",
+          "name": "菜鸟",
+          "status": "ok",
+          "trackName": "菜鸟—快递物流轻松查寄取",
+          "sellerName": "Hangzhou Cainiao Logistics Information Technology Co., Ltd",
+          "trackId": 951610982,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/1c/86/171c8646-3cec-c100-f6f8-adfa0290a742/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/logistics/cainiao.png"
+        },
+        {
+          "slug": "zto",
+          "search": "中通快递",
+          "vendor": "ZTO",
+          "name": "中通快递",
+          "status": "ok",
+          "trackName": "中通快递",
+          "sellerName": "ZTO Express Stock Co., Ltd.",
+          "trackId": 713517954,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/11/35/fa113578-fee8-fcd5-2ae7-f2360d8077a9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/logistics/zto.png"
+        },
+        {
+          "slug": "yto",
+          "search": "圆通速递",
+          "vendor": "YTO",
+          "name": "圆通速递",
+          "status": "ok",
+          "trackName": "圆通快递",
+          "sellerName": "Yuantong Express Delivery Co.,Ltd.",
+          "trackId": 997202015,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/56/62/a5566277-2ade-b18d-cc1d-b08de0eec4e5/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/logistics/yto.png"
+        },
+        {
+          "slug": "deppon",
+          "search": "德邦快递",
+          "vendor": "Deppon",
+          "name": "德邦快递",
+          "status": "ok",
+          "trackName": "德邦快递-德邦官方账号 超过3公斤，大件发德邦",
+          "sellerName": "CHINA DEPPON LOGISTICS Co., LTD.,",
+          "trackId": 914237562,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/cc/53/99cc53f9-fc57-db66-10be-fafec7e34c43/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/logistics/deppon.png"
+        }
+      ]
+    },
+    {
+      "key": "tickets",
+      "name": "票务演出",
+      "apps": [
+        {
+          "slug": "damai",
+          "search": "大麦",
+          "vendor": "Damai",
+          "name": "大麦",
+          "status": "ok",
+          "trackName": "大麦 - 电影、演出、体育购票平台",
+          "sellerName": "Beijing Damai Cultural Media Development Co., Ltd.",
+          "trackId": 513829338,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/08/f8/3608f805-a263-acdf-8693-ba8c4f457320/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tickets/damai.png"
+        },
+        {
+          "slug": "maoyan",
+          "search": "猫眼电影",
+          "vendor": "Maoyan",
+          "name": "猫眼电影",
+          "status": "ok",
+          "trackName": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐",
+          "sellerName": "Beijing Maoyan Culture Media Co., Ltd.",
+          "trackId": 504274740,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/4b/ba/ab4bbaed-c38d-7e93-325b-45f092f4eccd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tickets/maoyan.png"
+        },
+        {
+          "slug": "piaoniu",
+          "search": "票牛",
+          "vendor": "Piaoniu",
+          "name": "票牛",
+          "status": "ok",
+          "trackName": "票牛-演唱会音乐节购票平台",
+          "sellerName": "Songpin Network Technology Co. Ltd.",
+          "trackId": 1052455390,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/fa/82/79fa8270-ea2c-044a-1306-991d2a3a2e1b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tickets/piaoniu.png"
+        },
+        {
+          "slug": "mticket",
+          "search": "摩天轮票务",
+          "vendor": "Mticket",
+          "name": "摩天轮票务",
+          "status": "ok",
+          "trackName": "摩天轮-演唱会、赛事、剧",
+          "sellerName": "Shanghai RuiShang Information Technology Co., Ltd.",
+          "trackId": 1054861613,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/55/a2/e655a250-64fe-dc1f-7f04-96856b6900fd/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tickets/mticket.png"
+        },
+        {
+          "slug": "showstart",
+          "search": "秀动",
+          "vendor": "Showstart",
+          "name": "秀动",
+          "status": "ok",
+          "trackName": "秀动-看现场演出的移动票务平台",
+          "sellerName": "Beijing Taihe Leren Culture & Art Co., Ltd.",
+          "trackId": 923912459,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/67/eb/ac67ebbf-bac8-1810-506e-2c716e18b4b9/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/tickets/showstart.png"
+        }
+      ]
+    },
+    {
+      "key": "language",
+      "name": "语言学习",
+      "apps": [
+        {
+          "slug": "duolingo",
+          "search": "多邻国",
+          "vendor": "Duolingo",
+          "name": "多邻国",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Duolingo: Learn Languages",
+          "sellerName": "Duolingo, Inc",
+          "trackId": 570060128,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/75/94/127594ad-5261-7242-aa9f-1b8bddcec173/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/language/duolingo.png"
+        },
+        {
+          "slug": "shanbay",
+          "search": "扇贝单词",
+          "vendor": "Shanbay",
+          "name": "扇贝单词",
+          "status": "ok",
+          "trackName": "扇贝单词英语版-四六级背单词、考研单词必备",
+          "sellerName": "Nanjing Beiwan Information & Tech Ltd.",
+          "trackId": 698013609,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/32/6d/34326d35-8c2c-9bbe-11c6-1108ce7ad856/AppIconLiquid-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/language/shanbay.png"
+        },
+        {
+          "slug": "liulishuo",
+          "search": "英语流利说",
+          "vendor": "Liulishuo",
+          "name": "英语流利说",
+          "status": "ok",
+          "country": "cn",
+          "trackName": "流利说·英语-学英语口语地道发音",
+          "sellerName": "Shanghai Liulishuo Information Technology Ltd.",
+          "trackId": 597364850,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/4f/69/6c4f6963-b1ae-8e85-1da5-927e48125bff/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/language/liulishuo.png"
+        },
+        {
+          "slug": "hujiang",
+          "search": "沪江开心词场",
+          "vendor": "Hujiang",
+          "name": "沪江开心词场",
+          "status": "ok",
+          "trackName": "沪江开心词场-多语种趣味闯关背单词",
+          "sellerName": "Shanghai Xingcang Technology (Group) Corporation Limited",
+          "trackId": 635206028,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/4b/b1/c64bb1c0-a721-331e-d163-f00b55ffac93/AppIconCiChang-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/language/hujiang.png"
+        },
+        {
+          "slug": "keke",
+          "search": "可可英语",
+          "vendor": "Keke",
+          "name": "可可英语",
+          "status": "ok",
+          "trackName": "可可英语-英语听力口语训练神器",
+          "sellerName": "Beijing Coco Education Technology Co., Ltd.",
+          "trackId": 557537604,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/57/20/e7572011-df61-6d28-84c7-7b39e1f79bc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/512x512bb.jpg",
+          "file": "references/icon-library/language/keke.png"
+        }
+      ]
+    },
+    {
+      "key": "fintech-biz",
+      "name": "财税与报销",
+      "apps": [
+        {
+          "slug": "kingdee",
+          "search": "金蝶精斗云",
+          "vendor": "Kingdee",
+          "name": "金蝶精斗云",
+          "status": "ok",
+          "trackName": "金蝶精斗云标准版",
+          "sellerName": "Shenzhen Kingdee Jingdouyun Network Technology Co., Ltd.",
+          "trackId": 1218146019,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/7f/00/3a7f009a-0f06-b6b3-98a7-53149c3c487e/AppIcon-0-0-1x_U007emarketing-0-9-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/fintech-biz/kingdee.png"
+        },
+        {
+          "slug": "yonyou",
+          "search": "用友畅捷通",
+          "vendor": "Yonyou",
+          "name": "用友畅捷通",
+          "status": "ok",
+          "trackName": "好生意-用友畅捷通进销存出入库存管理软件ERP",
+          "sellerName": "Chanjet Information Technology Co., Ltd.",
+          "trackId": 1366036892,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/9e/71/1a9e71ec-a578-664a-dd47-9d03d685dadc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/fintech-biz/yonyou.png"
+        },
+        {
+          "slug": "baiwang",
+          "search": "百望云",
+          "vendor": "Baiwang",
+          "name": "百望云",
+          "status": "ok",
+          "trackName": "百望云",
+          "sellerName": "Best Wonder Co.,Ltd.",
+          "trackId": 1383743990,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/a5/71/a0a57102-e0a4-35d2-86d2-8e3e508282e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/fintech-biz/baiwang.png"
+        },
+        {
+          "slug": "fenbeitong",
+          "search": "分贝通",
+          "vendor": "Fenbeitong",
+          "name": "分贝通",
+          "status": "ok",
+          "trackName": "分贝通-下一代支出管理平台",
+          "sellerName": "Beijing FinHub Technology Co., ltd",
+          "trackId": 1113869326,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/20/51/8e20511c-7d7d-ee3e-2625-4762e73b075c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/fintech-biz/fenbeitong.png"
+        },
+        {
+          "slug": "yikuaibao",
+          "search": "易快报",
+          "vendor": "Yikuaibao",
+          "name": "合思·易快报",
+          "status": "ok",
+          "trackName": "合思-敏捷的财务收支管理平台",
+          "sellerName": "Beijing Hesihuizhi Information Technology Co., Ltd.",
+          "trackId": 996028722,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/0f/2c/2a0f2cc6-e7de-a703-26cf-a41604f16863/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/fintech-biz/yikuaibao.png"
+        }
+      ]
+    },
+    {
+      "key": "smarthome",
+      "name": "智能家居",
+      "apps": [
+        {
+          "slug": "mi-home",
+          "search": "米家",
+          "vendor": "Xiaomi",
+          "name": "米家",
+          "status": "ok",
+          "trackName": "米家",
+          "sellerName": "Beijing Xiaomi Co., Ltd",
+          "trackId": 957323480,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/99/a0/8899a013-57c5-483d-2481-8f47de8a9313/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/smarthome/mi-home.png"
+        },
+        {
+          "slug": "huawei-smart",
+          "search": "华为智慧生活",
+          "vendor": "Huawei",
+          "name": "华为智慧生活",
+          "status": "ok",
+          "trackName": "华为智慧生活",
+          "sellerName": "Huawei Software Technologies Co., Ltd.",
+          "trackId": 1266194141,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bd/43/13bd43ea-d23f-5e18-518f-d7ee9d6941d4/AppIcon-0-1x_U007ephone-0-11-0-sRGB-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/smarthome/huawei-smart.png"
+        },
+        {
+          "slug": "hikvision",
+          "search": "海康威视",
+          "vendor": "Hikvision",
+          "name": "海康威视",
+          "status": "ok",
+          "trackName": "海康互联",
+          "sellerName": "Hikvision Digital Technology Co.,Ltd",
+          "trackId": 1204049966,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/16/98/4e1698db-85b8-3638-149a-8f4d54e198d8/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/smarthome/hikvision.png"
+        },
+        {
+          "slug": "tuya",
+          "search": "涂鸦智能",
+          "vendor": "Tuya",
+          "name": "涂鸦智能",
+          "status": "ok",
+          "trackName": "涂鸦",
+          "sellerName": "Hangzhou Tuya Information Technology Co.,Ltd",
+          "trackId": 1586116399,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/d3/3a/65d33a32-a9f4-009a-8cc3-97a609712139/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/smarthome/tuya.png"
+        },
+        {
+          "slug": "midea",
+          "search": "美的美居",
+          "vendor": "Midea",
+          "name": "美的美居",
+          "status": "ok",
+          "trackName": "美的美居",
+          "sellerName": "Midea Group Co., Ltd.",
+          "trackId": 948600146,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/af/ca/d9afca4f-46f6-29a3-943c-f5befbbd5789/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/smarthome/midea.png"
+        }
+      ]
+    },
+    {
+      "key": "robotics",
+      "name": "无人机与机器人",
+      "apps": [
+        {
+          "slug": "dji",
+          "search": "DJI大疆",
+          "vendor": "DJI",
+          "name": "DJI大疆",
+          "status": "ok",
+          "trackName": "DJI Mimo",
+          "sellerName": "SZ DJI TECHNOLOGY CO., LTD",
+          "trackId": 1431720653,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/cb/09/5dcb09bc-3ce5-990d-aaea-c71fa57de1ec/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/robotics/dji.png"
+        },
+        {
+          "slug": "ecovacs",
+          "search": "科沃斯",
+          "vendor": "Ecovacs",
+          "name": "科沃斯",
+          "status": "ok",
+          "trackName": "科沃斯机器人——让机器人服务全球家庭",
+          "sellerName": "Ecovacs Robotics Inc.",
+          "trackId": 1098484047,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/39/58/eb395810-b028-31ea-f2a1-324e609bb26d/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/robotics/ecovacs.png"
+        },
+        {
+          "slug": "roborock",
+          "search": "石头科技",
+          "vendor": "Roborock",
+          "name": "石头科技",
+          "status": "ok",
+          "trackName": "Roborock",
+          "sellerName": "Beijing Rockrobo Technology Co., Ltd.",
+          "trackId": 1462875428,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/66/60/9b6660a4-af7d-66e6-78ff-baceff0f102c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/robotics/roborock.png"
+        },
+        {
+          "slug": "narwal",
+          "search": "云鲸智能",
+          "vendor": "Narwal",
+          "name": "云鲸智能",
+          "status": "ok",
+          "trackName": "云鲸智能",
+          "sellerName": "Yunjing Intelligence Innovation Shenzhen Co. Ltd.",
+          "trackId": 1462004352,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/09/25/d2092548-bdce-9614-bacc-7937952d9068/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+          "file": "references/icon-library/robotics/narwal.png"
+        }
+      ]
+    },
+    {
+      "key": "accounting",
+      "name": "记账与信用卡",
+      "apps": [
+        {
+          "slug": "suishouji",
+          "search": "随手记",
+          "vendor": "Suishouji",
+          "name": "随手记",
+          "status": "ok",
+          "trackName": "随手记-快捷自动记账",
+          "sellerName": "Shenzhen Mingshu Information Co., Ltd.",
+          "trackId": 372353614,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/69/c6/8369c641-5079-a169-8ad0-54b142abc3cb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/accounting/suishouji.png"
+        },
+        {
+          "slug": "shark",
+          "search": "鲨鱼记账",
+          "vendor": "Shark",
+          "name": "鲨鱼记账",
+          "status": "ok",
+          "trackName": "鲨鱼记账-3秒钟快速记账手机助手",
+          "sellerName": "Smart Shark Network Technology(Beijing)Co.,Ltd",
+          "trackId": 1079718756,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9c/07/159c0730-5be8-50fb-fd48-b22ac279ff37/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/accounting/shark.png"
+        },
+        {
+          "slug": "qianji",
+          "search": "钱迹",
+          "vendor": "Qianji",
+          "name": "钱迹",
+          "status": "ok",
+          "trackName": "钱迹记账 - 自动记账、预算规划、资产管理",
+          "sellerName": "昱春 唐",
+          "trackId": 1473785373,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/8d/14/988d1442-739c-4dd7-17f9-d6462e0c76e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/accounting/qianji.png"
+        },
+        {
+          "slug": "kanu",
+          "search": "卡牛",
+          "vendor": "Kanu",
+          "name": "卡牛",
+          "status": "ok",
+          "trackName": "卡牛信用管家-您的智能账单小助手",
+          "sellerName": "Shenzhen Kaniu Technology Co., Ltd",
+          "trackId": 1192251326,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/f0/7e/35f07eb8-2895-72a3-cad9-5aa5ba9b8e5f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/accounting/kanu.png"
+        },
+        {
+          "slug": "credit51",
+          "search": "51信用卡",
+          "vendor": "51credit",
+          "name": "51信用卡",
+          "status": "ok",
+          "trackName": "51信用卡管家极速版-账单管理工具",
+          "sellerName": "Hangzhou Enniu Tech Ltd.",
+          "trackId": 1394535698,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/43/7f/13/437f1351-a0e5-7108-6499-f534140e7159/AppIconPure-0-0-1x_U007emarketing-0-0-0-6-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+          "file": "references/icon-library/accounting/credit51.png"
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "name": "设计与创意",
+      "apps": [
+        {
+          "slug": "zcool",
+          "search": "站酷",
+          "vendor": "Zcool",
+          "name": "站酷",
+          "status": "ok",
+          "trackName": "ZCOOL站酷 - 设计师赚钱、找灵感、看资讯社区",
+          "sellerName": "Beijing ZCOOL Network Technology Co., Ltd.",
+          "trackId": 1014933300,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/53/ab/f053abe9-50d3-374e-17cb-fd0002414224/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/design/zcool.png"
+        },
+        {
+          "slug": "huaban",
+          "search": "花瓣",
+          "vendor": "Huaban",
+          "name": "花瓣",
+          "status": "ok",
+          "trackName": "花瓣 - 设计师的灵感创意社区",
+          "sellerName": "Gaoding Xiamen Information Service Co., Ltd",
+          "trackId": 494813494,
+          "country": "cn",
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/35/9e/b0359e16-9c76-9ca2-9b23-12d9d674615d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/design/huaban.png"
+        },
+        {
+          "slug": "pinterest",
+          "search": "Pinterest",
+          "vendor": "Pinterest",
+          "name": "Pinterest",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Pinterest",
+          "sellerName": "Pinterest, Inc.",
+          "trackId": 429047995,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/f3/be/57f3be01-fe71-d500-5b5c-6eaf3fd2abf9/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/design/pinterest.png"
+        },
+        {
+          "slug": "behance",
+          "search": "Behance",
+          "vendor": "Adobe",
+          "name": "Behance",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Behance – Creative Portfolios",
+          "sellerName": "Adobe Inc.",
+          "trackId": 489667151,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/8c/95/e18c9558-bfb7-5b48-ab46-c12ca74f9a93/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/design/behance.png"
+        },
+        {
+          "slug": "figma",
+          "search": "Figma",
+          "vendor": "Figma",
+          "name": "Figma",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Figma",
+          "sellerName": "Figma, Inc.",
+          "trackId": 1152747299,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/bb/4e/73bb4ef5-61ca-4a8f-af0c-ef02a95fbb0c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/design/figma.png"
+        }
+      ]
+    },
+    {
+      "key": "devtools",
+      "name": "开发者工具",
+      "apps": [
+        {
+          "slug": "github",
+          "search": "GitHub",
+          "vendor": "GitHub",
+          "name": "GitHub",
+          "country": "us",
+          "status": "ok",
+          "trackName": "GitHub",
+          "sellerName": "GitHub",
+          "trackId": 1477376905,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/devtools/github.png"
+        },
+        {
+          "slug": "textastic",
+          "search": "Textastic",
+          "vendor": "Textastic",
+          "name": "Textastic",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Textastic Code Editor",
+          "sellerName": "Alexander Blach",
+          "trackId": 1049254261,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/e0/bb/38e0bb28-0527-6980-c6ce-16279645b7f3/Textastic_App_Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/devtools/textastic.png"
+        },
+        {
+          "slug": "working-copy",
+          "search": "Working Copy",
+          "vendor": "Working Copy",
+          "name": "Working Copy",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Git client - Working Copy",
+          "sellerName": "Anders Borum",
+          "trackId": 896694807,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/a4/b5/96a4b5c8-b5a2-7e96-5760-34c9f1565c03/Regular-Icon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/devtools/working-copy.png"
+        },
+        {
+          "slug": "koder",
+          "search": "Koder",
+          "vendor": "Koder",
+          "name": "Koder",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Koder Code Editor",
+          "sellerName": "Reny Mustika",
+          "trackId": 1447489375,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/eb/1c/a1/eb1ca1c1-be59-166e-4c27-a9823613128a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+          "file": "references/icon-library/devtools/koder.png"
+        },
+        {
+          "slug": "termius",
+          "search": "Termius",
+          "vendor": "Termius",
+          "name": "Termius",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Termius - Modern SSH Client",
+          "sellerName": "Termius Corporation",
+          "trackId": 549039908,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/df/9a/9edf9abc-12c2-c801-a0bf-e5a3e866be32/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/devtools/termius.png"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "name": "数字资产",
+      "apps": [
+        {
+          "slug": "okx",
+          "search": "OKX",
+          "vendor": "OKX",
+          "name": "OKX",
+          "country": "us",
+          "status": "ok",
+          "trackName": "OKX: Buy Bitcoin BTC & Crypto",
+          "sellerName": "OKX Inc.",
+          "trackId": 1327268470,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/fe/b7/eafeb7d2-e19c-05fc-fbd5-10f33cd77cd1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/crypto/okx.png"
+        },
+        {
+          "slug": "binance",
+          "search": "币安",
+          "vendor": "Binance",
+          "name": "Binance.US",
+          "country": "us",
+          "status": "ok",
+          "trackName": "Binance.US: Crypto Exchange",
+          "sellerName": "BAM TECHNOLOGY SERVICES INC",
+          "trackId": 1492670702,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/71/5d/de715d35-1ee7-da53-8772-060f5a7f0b0f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/crypto/binance.png"
+        },
+        {
+          "slug": "imtoken",
+          "search": "imToken",
+          "vendor": "imToken",
+          "name": "imToken",
+          "status": "ok",
+          "country": "us",
+          "trackName": "imToken: BTC & ETH Wallet",
+          "sellerName": "IMTOKEN PTE. LTD.",
+          "trackId": 1384798940,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/37/1b/e7371b8b-3830-c6fe-0b56-b1cd6adea5e9/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/crypto/imtoken.png"
+        },
+        {
+          "slug": "metamask",
+          "search": "MetaMask",
+          "vendor": "MetaMask",
+          "name": "MetaMask",
+          "country": "us",
+          "status": "ok",
+          "trackName": "MetaMask: Trade Crypto",
+          "sellerName": "ConsenSys AG",
+          "trackId": 1438144202,
+          "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/bc/01/aabc018e-7f4b-fd42-5a8d-6587a9d9a94a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+          "file": "references/icon-library/crypto/metamask.png"
+        }
+      ]
     }
   ]
 }
