@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主流 App 图标参考库</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.6 -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+         background:#f5f5f7; color:#1d1d1f; transition:.25s; }
+  body.dark { background:#1d1d1f; color:#f5f5f7; }
+  header { position:sticky; top:0; z-index:10; padding:16px 24px; display:flex; gap:12px; align-items:center;
+            flex-wrap:wrap; backdrop-filter:saturate(180%) blur(20px);
+            background:rgba(245,245,247,.8); border-bottom:1px solid rgba(0,0,0,.08); }
+  body.dark header { background:rgba(29,29,31,.8); border-color:rgba(255,255,255,.1); }
+  h1 { font-size:20px; margin:0; font-weight:700; }
+  .meta { font-size:12px; opacity:.6; }
+  .spacer { flex:1; }
+  button, select { font:inherit; padding:7px 14px; border-radius:8px; border:1px solid rgba(0,0,0,.15);
+                   background:#fff; color:inherit; cursor:pointer; }
+  body.dark button, body.dark select { background:#2c2c2e; border-color:rgba(255,255,255,.2); }
+  input { font:inherit; padding:7px 12px; border-radius:8px; border:1px solid rgba(0,0,0,.15);
+           background:#fff; color:inherit; width:220px; }
+  body.dark input { background:#2c2c2e; border-color:rgba(255,255,255,.2); }
+  main { max-width:1200px; margin:0 auto; padding:24px; }
+  section { margin-bottom:36px; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:.06em; opacity:.55; margin:0 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:16px; }
+  .card { margin:0; padding:14px; border-radius:16px; background:rgba(128,128,128,.08);
+           text-align:center; transition:.2s; }
+  .card:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(0,0,0,.15); }
+  .card img { width:88px; height:88px; border-radius:20px; display:block; margin:0 auto 10px;
+               box-shadow:0 2px 8px rgba(0,0,0,.12); }
+  .card figcaption { display:flex; flex-direction:column; gap:2px; }
+  .card strong { font-size:13px; }
+  .card span { font-size:11px; opacity:.55; }
+  .card a { font-size:11px; color:#007aff; text-decoration:none; }
+  body.dark .card a { color:#0a84ff; }
+  .hidden { display:none !important; }
+  footer { text-align:center; font-size:12px; opacity:.5; padding:24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>主流 App 图标参考库</h1>
+  <span class="meta">40 个图标 · 8 个品类</span>
+  <span class="spacer"></span>
+  <input id="q" type="search" placeholder="搜索名称 / 厂商…">
+  <select id="cat"><option value="">全部分类</option><option value="social">社交沟通</option><option value="shortvideo">短视频内容</option><option value="ecommerce">电商购物</option><option value="aitools">AI 与效率</option><option value="finance">金融理财</option><option value="life">出行生活</option><option value="media">音乐视频</option><option value="reading">资讯阅读</option></select>
+  <button id="theme">🌙 深色</button>
+</header>
+<main>
+      <section>
+        <h2>社交沟通</h2>
+        <div class="grid">
+        <figure class="card" data-name="微信">
+          <img src="social/wechat.png" alt="微信" loading="lazy">
+          <figcaption>
+            <strong>微信</strong>
+            <span>Tencent Technology (Shenzhen) Company Limited</span>
+            <a href="https://apps.apple.com/app/id414478124" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="QQ">
+          <img src="social/qq.png" alt="QQ" loading="lazy">
+          <figcaption>
+            <strong>QQ</strong>
+            <span>Tencent Technology (Shenzhen) Company Limited</span>
+            <a href="https://apps.apple.com/app/id444934666" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="微博">
+          <img src="social/weibo.png" alt="微博" loading="lazy">
+          <figcaption>
+            <strong>微博</strong>
+            <span>SINA Corporation</span>
+            <a href="https://apps.apple.com/app/id350962117" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="小红书">
+          <img src="social/xiaohongshu.png" alt="小红书" loading="lazy">
+          <figcaption>
+            <strong>小红书</strong>
+            <span>Xingin Information Technology (Shanghai) Co., Ltd</span>
+            <a href="https://apps.apple.com/app/id741292507" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="飞书">
+          <img src="social/feishu.png" alt="飞书" loading="lazy">
+          <figcaption>
+            <strong>飞书</strong>
+            <span>Beijing Feishu Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id1401729613" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>短视频内容</h2>
+        <div class="grid">
+        <figure class="card" data-name="抖音">
+          <img src="shortvideo/douyin.png" alt="抖音" loading="lazy">
+          <figcaption>
+            <strong>抖音</strong>
+            <span>Beijing Douyin Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id1142110895" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="快手">
+          <img src="shortvideo/kuaishou.png" alt="快手" loading="lazy">
+          <figcaption>
+            <strong>快手</strong>
+            <span>Beijing Kwai Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id440948110" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="哔哩哔哩">
+          <img src="shortvideo/bilibili.png" alt="哔哩哔哩" loading="lazy">
+          <figcaption>
+            <strong>哔哩哔哩</strong>
+            <span>Shanghai Bilibili Animation Co.,Ltd</span>
+            <a href="https://apps.apple.com/app/id736536022" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="AcFun">
+          <img src="shortvideo/acfun.png" alt="AcFun" loading="lazy">
+          <figcaption>
+            <strong>AcFun</strong>
+            <span>Beijing Danmu Network Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id894974941" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="西瓜视频">
+          <img src="shortvideo/xigua.png" alt="西瓜视频" loading="lazy">
+          <figcaption>
+            <strong>西瓜视频</strong>
+            <span>Beijing Douyin Information Service Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id1134496215" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>电商购物</h2>
+        <div class="grid">
+        <figure class="card" data-name="淘宝">
+          <img src="ecommerce/taobao.png" alt="淘宝" loading="lazy">
+          <figcaption>
+            <strong>淘宝</strong>
+            <span>Zhejiang Taobao Network Co.,Ltd</span>
+            <a href="https://apps.apple.com/app/id387682726" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="京东">
+          <img src="ecommerce/jd.png" alt="京东" loading="lazy">
+          <figcaption>
+            <strong>京东</strong>
+            <span>Beijing Jingdong Century Trading Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id414245413" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="拼多多">
+          <img src="ecommerce/pinduoduo.png" alt="拼多多" loading="lazy">
+          <figcaption>
+            <strong>拼多多</strong>
+            <span>Shanghai Xunmeng Information Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id1044283059" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="闲鱼">
+          <img src="ecommerce/xianyu.png" alt="闲鱼" loading="lazy">
+          <figcaption>
+            <strong>闲鱼</strong>
+            <span>Zhejiang Alibaba Xianyu Network Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id510909506" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="唯品会">
+          <img src="ecommerce/vipshop.png" alt="唯品会" loading="lazy">
+          <figcaption>
+            <strong>唯品会</strong>
+            <span>Guangzhou Vipshop E-Commerce Co.,Ltd.</span>
+            <a href="https://apps.apple.com/app/id417200582" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>AI 与效率</h2>
+        <div class="grid">
+        <figure class="card" data-name="豆包">
+          <img src="aitools/doubao.png" alt="豆包" loading="lazy">
+          <figcaption>
+            <strong>豆包</strong>
+            <span>Beijing Chuntian Zhiyun Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id6459478672" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="DeepSeek">
+          <img src="aitools/deepseek.png" alt="DeepSeek" loading="lazy">
+          <figcaption>
+            <strong>DeepSeek</strong>
+            <span>Hangzhou DeepSeek Artificial Intelligence Co., Ltd</span>
+            <a href="https://apps.apple.com/app/id6737597349" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="Kimi">
+          <img src="aitools/kimi.png" alt="Kimi" loading="lazy">
+          <figcaption>
+            <strong>Kimi</strong>
+            <span>Beijing Moonshot Technology Co., Ltd</span>
+            <a href="https://apps.apple.com/app/id6474233312" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="通义千问">
+          <img src="aitools/tongyi.png" alt="通义千问" loading="lazy">
+          <figcaption>
+            <strong>通义千问</strong>
+            <span>Shanghai Zhixin Puhui Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id6466733523" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="ChatGPT">
+          <img src="aitools/chatgpt.png" alt="ChatGPT" loading="lazy">
+          <figcaption>
+            <strong>ChatGPT</strong>
+            <span>OpenAI OpCo, LLC</span>
+            <a href="https://apps.apple.com/app/id6448311069" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>金融理财</h2>
+        <div class="grid">
+        <figure class="card" data-name="支付宝">
+          <img src="finance/alipay.png" alt="支付宝" loading="lazy">
+          <figcaption>
+            <strong>支付宝</strong>
+            <span>Alipay (Hangzhou) Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id333206289" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="招商银行">
+          <img src="finance/cmb.png" alt="招商银行" loading="lazy">
+          <figcaption>
+            <strong>招商银行</strong>
+            <span>CHINA MERCHANTS BANK CO.,LTD.</span>
+            <a href="https://apps.apple.com/app/id392899425" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="中国工商银行">
+          <img src="finance/icbc.png" alt="中国工商银行" loading="lazy">
+          <figcaption>
+            <strong>中国工商银行</strong>
+            <span>Industrial and Commercial Bank of China</span>
+            <a href="https://apps.apple.com/app/id423514795" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="同花顺">
+          <img src="finance/tonghuashun.png" alt="同花顺" loading="lazy">
+          <figcaption>
+            <strong>同花顺</strong>
+            <span>Zhejiang Royalflush Cloud Software Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id303191318" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="雪球">
+          <img src="finance/xueqiu.png" alt="雪球" loading="lazy">
+          <figcaption>
+            <strong>雪球</strong>
+            <span>Snowball Finance Inc</span>
+            <a href="https://apps.apple.com/app/id492180369" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>出行生活</h2>
+        <div class="grid">
+        <figure class="card" data-name="美团">
+          <img src="life/meituan.png" alt="美团" loading="lazy">
+          <figcaption>
+            <strong>美团</strong>
+            <span>Sankuai Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id423084029" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="滴滴出行">
+          <img src="life/didi.png" alt="滴滴出行" loading="lazy">
+          <figcaption>
+            <strong>滴滴出行</strong>
+            <span>Didi Chuxing (Beijing) Network Platform Technology Co., Ltd</span>
+            <a href="https://apps.apple.com/app/id554499054" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="高德地图">
+          <img src="life/amap.png" alt="高德地图" loading="lazy">
+          <figcaption>
+            <strong>高德地图</strong>
+            <span>AutoNavi Information Technology Co. Ltd.</span>
+            <a href="https://apps.apple.com/app/id461703208" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="大众点评">
+          <img src="life/dianping.png" alt="大众点评" loading="lazy">
+          <figcaption>
+            <strong>大众点评</strong>
+            <span>Hanhai Information Technology (Shanghai) Co.Ltd</span>
+            <a href="https://apps.apple.com/app/id351091731" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="携程旅行">
+          <img src="life/ctrip.png" alt="携程旅行" loading="lazy">
+          <figcaption>
+            <strong>携程旅行</strong>
+            <span>Shanghai Ctrip Commerce Co.,Ltd</span>
+            <a href="https://apps.apple.com/app/id379395415" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>音乐视频</h2>
+        <div class="grid">
+        <figure class="card" data-name="网易云音乐">
+          <img src="media/netease-music.png" alt="网易云音乐" loading="lazy">
+          <figcaption>
+            <strong>网易云音乐</strong>
+            <span>Hangzhou Netease Cloud Music Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id590338362" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="QQ音乐">
+          <img src="media/qqmusic.png" alt="QQ音乐" loading="lazy">
+          <figcaption>
+            <strong>QQ音乐</strong>
+            <span>Tencent Technology (Shenzhen) Company Limited</span>
+            <a href="https://apps.apple.com/app/id414603431" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="酷狗音乐">
+          <img src="media/kugou.png" alt="酷狗音乐" loading="lazy">
+          <figcaption>
+            <strong>酷狗音乐</strong>
+            <span>Guangzhou KuGou Technology  CO. , LTD</span>
+            <a href="https://apps.apple.com/app/id472208016" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="腾讯视频">
+          <img src="media/tencent-video.png" alt="腾讯视频" loading="lazy">
+          <figcaption>
+            <strong>腾讯视频</strong>
+            <span>IMAGE FUTURE INVESTMENT (HK) LIMITED</span>
+            <a href="https://apps.apple.com/app/id1492898204" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="爱奇艺">
+          <img src="media/iqiyi.png" alt="爱奇艺" loading="lazy">
+          <figcaption>
+            <strong>爱奇艺</strong>
+            <span>Beijing IQIYI Science &amp; Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id393765873" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section>
+        <h2>资讯阅读</h2>
+        <div class="grid">
+        <figure class="card" data-name="今日头条">
+          <img src="reading/toutiao.png" alt="今日头条" loading="lazy">
+          <figcaption>
+            <strong>今日头条</strong>
+            <span>Beijing Douyin Information Service Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id529092160" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="知乎">
+          <img src="reading/zhihu.png" alt="知乎" loading="lazy">
+          <figcaption>
+            <strong>知乎</strong>
+            <span>Beijing Zhizhetianxia Technology Co., Ltd.</span>
+            <a href="https://apps.apple.com/app/id432274380" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="豆瓣">
+          <img src="reading/douban.png" alt="豆瓣" loading="lazy">
+          <figcaption>
+            <strong>豆瓣</strong>
+            <span>Beijing Douwang Technology Company Limited</span>
+            <a href="https://apps.apple.com/app/id907002334" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="得到">
+          <img src="reading/dedao.png" alt="得到" loading="lazy">
+          <figcaption>
+            <strong>得到</strong>
+            <span>Beijing  logicreation Information &amp; Technology Co., Ltd</span>
+            <a href="https://apps.apple.com/app/id1016323413" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="card" data-name="微信读书">
+          <img src="reading/weread.png" alt="微信读书" loading="lazy">
+          <figcaption>
+            <strong>微信读书</strong>
+            <span>Tencent Technology (Shenzhen) Company Limited</span>
+            <a href="https://apps.apple.com/app/id952059546" target="_blank" rel="noopener">App Store ↗</a>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+</main>
+<footer>所有图标版权归原厂商所有，仅供设计参考与学习，不得直接用于商业产品。</footer>
+<script>
+  const q = document.getElementById('q'), cat = document.getElementById('cat'), theme = document.getElementById('theme');
+  q.addEventListener('input', filter); cat.addEventListener('change', filter);
+  function filter() {
+    const kw = q.value.trim().toLowerCase(), ck = cat.value;
+    document.querySelectorAll('section').forEach(sec => {
+      const okCat = !ck || sec.querySelector('h2').textContent === document.querySelector(`#cat option[value="${ck}"]`).textContent;
+      let any = false;
+      sec.querySelectorAll('.card').forEach(card => {
+        const hit = !kw || card.dataset.name.toLowerCase().includes(kw) ||
+                    card.querySelector('span').textContent.toLowerCase().includes(kw);
+        card.classList.toggle('hidden', !hit); any = any || hit;
+      });
+      sec.classList.toggle('hidden', !okCat || !any);
+    });
+  }
+  theme.addEventListener('click', () => {
+    const d = document.body.classList.toggle('dark');
+    theme.textContent = d ? '☀️ 浅色' : '🌙 深色';
+  });
+</script>
+</body>
+</html>

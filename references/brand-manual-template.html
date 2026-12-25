@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+  品牌手册模板（App 图标向）
+  用法：替换所有 {{...}} 占位符，或直接用 Codex 根据本模板生成定制手册。
+  设计要点：
+   - 移动端优先（max-width:1080，单列）
+   - 色块用 CSS 变量，改一处全稿生效
+   - 图标展示用内联 SVG（保证离线可用）
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{品牌名}} · 品牌手册</title>
+<style>
+  :root{
+    --c1:{{主色1}}; --c2:{{主色2}}; --c3:{{点缀色}};
+    --ink:{{正文色}}; --muted:{{次要文字}}; --paper:{{纸面底色}};
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;
+       color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px 96px}
+  /* 封面 */
+  header.hero{background:linear-gradient(135deg,var(--c1),var(--c2) 55%,var(--c3));
+            padding:88px 32px 72px;border-radius:0 0 40px 40px}
+  .hero-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+  .hero img{width:140px;height:140px;border-radius:34px;box-shadow:0 20px 50px rgba(0,60,40,.25)}
+  .hero h1{font-size:50px;color:#fff;font-weight:800;letter-spacing:2px;line-height:1.1}
+  .hero p{color:rgba(255,255,255,.9);font-size:17px;margin-top:8px;letter-spacing:3px}
+  /* 章节 */
+  h2{font-size:26px;margin:64px 0 18px;padding-left:14px;border-left:6px solid var(--c2);letter-spacing:1px}
+  .card{background:#fff;border-radius:20px;padding:28px 30px;margin:16px 0;
+        box-shadow:0 6px 26px rgba(10,60,40,.06)}
+  .grid{display:grid;gap:16px}
+  .g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:760px){.g2,.g3{grid-template-columns:1fr}}
+  /* 色板 */
+  .swatch{border-radius:16px;padding:20px;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+  .swatch b{font-size:19px}.swatch span{font-size:13px;opacity:.92;font-family:ui-monospace,Menlo,monospace}
+  .swatch.light{color:var(--ink)}
+  /* 图标展示 */
+  .logoBox{border-radius:16px;display:flex;align-items:center;justify-content:center;padding:26px;background:#fff}
+  .logoBox.dark{background:#062018}
+  .logoBox img{width:100%;max-width:280px;border-radius:22px}
+  .tag{display:inline-block;background:#E7F8EF;color:var(--c2);border-radius:999px;
+       padding:4px 14px;font-size:13px;margin:3px 4px 3px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #E6F0EA}
+  th{background:#EDF7F1;font-weight:700}
+  code{font-family:ui-monospace,Menlo,monospace;background:#EFF7F2;padding:2px 7px;border-radius:6px;font-size:13px}
+  .ok{color:var(--c2);font-weight:600}.no{color:#c0392b;font-weight:600}
+  ul{padding-left:20px}li{margin:6px 0}
+  .foot{margin-top:70px;padding-top:24px;border-top:1px solid #DBEAE1;font-size:13px;
+        color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <img src="{{图标SVG相对路径}}" alt="{{品牌名}} 标志">
+    <div>
+      <h1>{{品牌名}}</h1>
+      <p>{{英文名}} · BRAND GUIDELINES · V{{版本}}</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h2>一、品牌定位</h2>
+  <div class="card">
+    <p>{{一句话定位：业务、受众、气质。}}</p>
+    <p style="margin-top:10px">
+      <span class="tag">{{关键词1}}</span><span class="tag">{{关键词2}}</span><span class="tag">{{关键词3}}</span>
+      <span class="tag">{{关键词4}}</span><span class="tag">{{关键词5}}</span>
+    </p>
+  </div>
+
+  <h2>二、标志释义</h2>
+  <div class="grid g2">
+    <div class="card"><p><strong>图形符号。</strong>{{符号的形状、负空间、寓意。}}</p></div>
+    <div class="card"><p><strong>为什么契合。</strong>{{与品牌定位的关联。}}</p></div>
+  </div>
+
+  <h2>三、色彩规范</h2>
+  <div class="grid g3">
+    <div class="swatch" style="background:{{主色1}}"><b>{{主色1名}}</b><span>{{主色1 HEX}}</span></div>
+    <div class="swatch" style="background:{{主色2}}"><b>{{主色2名}}</b><span>{{主色2 HEX}}</span></div>
+    <div class="swatch light" style="background:{{点缀色}}"><b>{{点缀色名}}</b><span>{{点缀色 HEX}}</span></div>
+  </div>
+  <div class="card">
+    <table>
+      <tr><th>名称</th><th>HEX</th><th>用途</th></tr>
+      <tr><td>{{主色1名}}</td><td><code>{{主色1 HEX}}</code></td><td>{{用途}}</td></tr>
+      <tr><td>{{主色2名}}</td><td><code>{{主色2 HEX}}</code></td><td>{{用途}}</td></tr>
+      <tr><td>{{点缀色名}}</td><td><code>{{点缀色 HEX}}</code></td><td>{{用途}}</td></tr>
+    </table>
+  </div>
+
+  <h2>四、标志版本</h2>
+  <div class="grid g3">
+    <div class="logoBox"><img src="{{主标志}}" alt="主标志"></div>
+    <div class="logoBox dark"><img src="{{主标志}}" alt="深色底"></div>
+    <div class="logoBox"><img src="{{单色版}}" alt="单色版"></div>
+  </div>
+  <p style="font-size:13px;color:var(--muted);margin-top:10px">左：主标志　中：深色底　右：单色（用于雕刻/水印/单色印刷）。</p>
+
+  <h2>五、安全区与最小尺寸</h2>
+  <div class="grid g2">
+    <div class="card"><p><strong>安全区</strong>：四周保留 <code>≥ 符号高度 1/4</code> 空白，不放置其他元素。</p></div>
+    <div class="card"><p><strong>最小尺寸</strong>：数字端 <code>≥ 32 px</code>；印刷端 <code>≥ 12 mm</code>。低于此尺寸请使用简化符号。</p></div>
+  </div>
+
+  <h2>六、使用规范</h2>
+  <div class="grid g2">
+    <div class="card">
+      <p class="ok">✓ 推荐</p>
+      <ul>
+        <li>{{用法1}}</li><li>{{用法2}}</li><li>{{用法3}}</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="no">✗ 禁用</p>
+      <ul>
+        <li>不得拉伸、旋转或改变几何比例</li>
+        <li>不得更改渐变方向与配色</li>
+        <li>不得在杂乱背景上直接使用（需加底板）</li>
+        <li>不得添加描边、阴影、倒影等效果</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>七、应用示例</h2>
+  <div class="grid g3">
+    <div class="card" style="text-align:center"><img src="{{尺寸1}}" width="96" style="border-radius:22px"><p style="font-size:13px;margin-top:10px">{{场景1}}</p></div>
+    <div class="card" style="text-align:center"><img src="{{尺寸2}}" width="90" style="border-radius:20px"><p style="font-size:13px;margin-top:10px">{{场景2}}</p></div>
+    <div class="card" style="text-align:center;background:#062018"><img src="{{尺寸3}}" width="96" style="border-radius:22px"><p style="font-size:13px;margin-top:10px;color:#9fd8bd">{{场景3}}</p></div>
+  </div>
+
+  <div class="foot">
+    {{品牌名}} · 品牌手册 V{{版本}}<br>
+    文件：<code>{{主标志文件名}}</code> · {{单色版文件名}} · {{favicon}} · {{webmanifest}}<br>
+    {{备注：商标检索、字体授权、后续延展等}}
+  </div>
+
+</div>
+</body>
+</html>

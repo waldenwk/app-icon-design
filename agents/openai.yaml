@@ -1,0 +1,3 @@
+interface:
+  display_name: "App Icon Design"
+  short_description: "设计并导出 App 图标全套（含尺寸、favicon、PWA）"
