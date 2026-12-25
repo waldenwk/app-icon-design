@@ -6,6 +6,23 @@
 
 ---
 
+## 图标分发说明（重要）
+
+**本仓库不托管任何图标二进制文件。** 为避免未经授权传播受版权保护的第三方素材，PNG 图标已从 Git 中移除（本地技能目录仍保留，供你日常设计参考）。
+
+克隆本仓库后，需本地生成一次图标：
+
+```bash
+python3 scripts/fetch_icon_library.py      # 抓取全部（约 1–2 分钟）
+python3 scripts/build_icon_library.py      # 重建 catalog.md 与 viewer.html
+```
+
+生成后即可使用 `viewer.html` 与 `catalog.md`。
+
+> 补充：本技能目录在你本机已存有全部 141 个图标，无需重新抓取即可直接使用。
+
+---
+
 ## 内容总览
 
 | 品类 | 数量 | 代表 |
@@ -41,7 +58,7 @@ references/icon-library/
 ├── index.json         # 结构化目录数据（唯一数据源）
 ├── catalog.md         # 清单表格（由脚本生成）
 ├── viewer.html        # 可视化查看器（由脚本生成）
-└── <category>/<slug>.png   # 图标本体，按品类分目录
+└── <category>/<slug>.png   # 图标本体（本地生成，不入库；见上「图标分发说明」）
 ```
 
 > `catalog.md` 与 `viewer.html` 均由 `index.json` 生成，**不要手改**。改数据请编辑 `index.json` 后重跑生成脚本。
