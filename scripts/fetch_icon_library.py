@@ -32,6 +32,16 @@ def search(term, country):
     q = urllib.parse.urlencode({'term': term, 'country': country, 'media': 'software', 'limit': 8})
     return _get('https://itunes.apple.com/search?' + q).get('results', [])
 
+def search_retry(term, country, tries=3):
+    for i in range(tries):
+        try:
+            return search(term, country)
+        except Exception as e:
+            if '429' in str(e) and i < tries - 1:
+                time.sleep(2 + i * 2)
+                continue
+            raise
+
 def score(it, term, vendor):
     tn = (it.get('trackName') or '').lower(); sn = (it.get('sellerName') or '').lower()
     t = term.lower(); v = vendor.lower(); s = 0
@@ -46,9 +56,10 @@ def fetch_app(app):
         bid, country = BUNDLE_OVERRIDE[app['slug']]
         it = lookup_bundle(bid, country)
         if it: return it, country
-    for country in ('cn', 'us'):
+    countries = [app['country']] if app.get('country') else ['cn', 'us']
+    for country in countries:
         try:
-            results = search(app['search'], country)
+            results = search_retry(app['search'], country)
         except Exception:
             continue
         if results:
@@ -64,13 +75,17 @@ def download(url, path):
 
 def main():
     os.makedirs(RAW, exist_ok=True)
-    only = set(a for a in sys.argv[1:] if not a.startswith('-'))
+    argv = sys.argv[1:]
+    only_new = '--new' in argv
+    only = set(a for a in argv if not a.startswith('-'))
     data = json.load(open(INDEX, encoding='utf-8'))
     total = ok = 0
     for cat in data['categories']:
         os.makedirs(os.path.join(LIB, cat['key']), exist_ok=True)
         for app in cat['apps']:
             if only and app['slug'] not in only:
+                continue
+            if only_new and app.get('status') == 'ok':
                 continue
             total += 1
             print(f"[{app['slug']}] ...", end=' ', flush=True)
