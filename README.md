@@ -40,7 +40,7 @@ git clone https://github.com/waldenwk/app-icon-design.git \
 
 用自然语言描述需求即可触发，例如：
 
-- 「给一款叫 **页何 Yehem** 的 AI 集团做 App 图标，专业、科技感、墨绿+蓝」
+- 「给一款 **AI 效率工具** 做 App 图标，专业、科技感、墨绿+蓝」
 - 「这个产品要做小程序图标，参考头部竞品的风格」
 - 「我有个 Logo，帮我适配成全套 iOS / Android 图标」
 - 「把手册导成 PDF」「补一份深色模式专用标志」
