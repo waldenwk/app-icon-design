@@ -159,4 +159,4 @@ icons/
 ## 参考
 
 - `references/export-sizes.md` — 平台尺寸、导出命令、交付模板
-- `references/icon-library/` — 主流 App 图标参考库（8 品类 40 图标）
+- `references/icon-library/` — 主流 App 图标参考库（43 品类 261 图标）

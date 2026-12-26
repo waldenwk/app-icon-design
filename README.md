@@ -56,6 +56,8 @@ app-icon-design/
 ├── SKILL.md                          # 技能主说明（工作流、风格、自检、交付）
 ├── README.md                         # 本文件
 ├── CHANGELOG.md                      # 版本记录
+├── docs/
+│   └── skill-guide.md               # 技能详细说明（12 章）
 ├── agents/openai.yaml                # 界面元数据
 ├── references/
 │   ├── export-sizes.md               # 平台尺寸、导出命令、交付模板、商店素材规范
